@@ -1,0 +1,54 @@
+{
+  "protocol_version": "3.2.2",
+  "date_frozen": "2026-12-05",
+  "scope": "Limited pre-submission closeout locking S25 accession-first structural link, U. maydis timepoint metadata labels, editorial precision, and deep regression without recomputing frozen core alignments, graphs, RNA-seq, or H2/H3 statistics",
+  "parent_protocol": "protocol_v3_2_1_final_closeout.json",
+  "target_journal": "eLife (Tools and Resources)",
+  "frozen_prior_releases_preserved_byte_identical": [
+    "EXTERNAL_AI_REVIEW_PACK_v2.3.zip",
+    "EXTERNAL_AI_REVIEW_PACK_v2.4.zip",
+    "EXTERNAL_AI_REVIEW_PACK_v2.4.1.zip",
+    "EXTERNAL_AI_REVIEW_PACK_v3.0.zip",
+    "EXTERNAL_AI_REVIEW_PACK_v3.1.zip",
+    "EXTERNAL_AI_REVIEW_PACK_v3.2.zip",
+    "EXTERNAL_AI_REVIEW_PACK_v3.2.1.zip"
+  ],
+  "closeout_items": {
+    "A_s25_accession_first": {
+      "rule": "Use accession directly if present in frozen 2,520 V23_mature_ca_manifest.csv nodes; otherwise propagate via seq30_rep. Apply identically to both query and partner sets under frozen pass_v23_aln50 and pass_v23_min50.",
+      "expected_medians_strict_ssp_rbh_absent_pct": {
+        "R1_alnTM50": 53.2,
+        "R2_minTM50": 37.3
+      },
+      "expected_medians_any_rbh_absent_pct": {
+        "R1_alnTM50": 52.8,
+        "R2_minTM50": 36.3
+      },
+      "witness_ledger": "results/V322_cross_phylum_rbh_absent_structural_witnesses.csv.gz",
+      "deep_replay_requirement": "Recompute all 8 rows directly from frozen atlas, manifest, edge, gene, and RBH ledgers; assert direct node V2XL74 is not remapped to V2WJ81."
+    },
+    "B_umay_metadata_labels": {
+      "rule": "Parse hpi24_1..dpi12_3 into original_timepoint (24hpi, 2dpi, 4dpi, 8dpi, 12dpi) and replicate_or_block (rep{1..3}_within_timepoint) without implying longitudinal individual tracking.",
+      "numeric_invariance": "All 479,472 rows of (short, contrast_id, accession, source_gene_id, sample_id, phase, log2_expression) remain identical to frozen V3.2.1."
+    },
+    "C_editorial_and_visual": {
+      "title": "Bilateral structural matching reduces chimeric fold communities in pathogen secretomes",
+      "running_title": "Structural matching across pathogen secretomes",
+      "prose_refinements": [
+        "Replace 'resolves' with 'reduces' for 49.2%->11.9% mixed-topology clustering.",
+        "Remove unsubstantiated 'most current secretome atlases' generalization from cover letters.",
+        "Remove multi-cause enumeration lists from S25 Results/Discussion bridge sentences.",
+        "Split whole-transcriptome Results block into three concise paragraphs; tighten Limitations and Conclusions.",
+        "Add 'observed' to Abstract zero-error statement; clarify pair vs disulfide-bearing denominators in Section 5.",
+        "Widen Fig 6D Caution/Abstain and Unresolved boxes without altering data."
+      ]
+    },
+    "D_verification_and_packaging": {
+      "tests": 42,
+      "ssot_gates": 8,
+      "adversarial_mutations": 23,
+      "fresh_minimal_venv_replay": true,
+      "text_to_supp_1to1_audit": true
+    }
+  }
+}

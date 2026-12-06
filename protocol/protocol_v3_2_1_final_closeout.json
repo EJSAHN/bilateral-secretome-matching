@@ -1,0 +1,25 @@
+{
+  "protocol_version": "v3.2.1_final_closeout",
+  "date_frozen": "2026-12-05",
+  "parent_release": {
+    "zip": "EXTERNAL_AI_REVIEW_PACK_v3.2.zip",
+    "sha256": "d6a338511bb84d962b733a01337e7aedfc60dcd65c79a5ab94dbcf7bdbc75d65",
+    "protocol_v3_2_sha256": "b6c76d8234658bb8673d71c5ef27a04d0dfa6cd1e1231d35205dcedf83f9dcd6"
+  },
+  "non_recomputation_boundary": "Frozen V2.3/V2.4.1/V3.0/V3.1/V3.2 core structural alignments (92,506 TM-align scores), 1,172-pair exhaustive TM-align panel, 5,712-row SSP GEO normalization, frozen R1-R4 partitions (seed 20261203), 1,445 external cards, and 7EAU 30-pair NMR alignments are preserved untouched.",
+  "closeout_scope": {
+    "C1_cli_strict_input_contract": "Enforce unified FASTA-vs-structure ID canonicalization, duplicate/missing ID detection, precursor-vs-mature mismatch detection, and strict residue-by-residue sequence + length validation (no silent X/UNK wildcard match) in query_suss_atlas.py BEFORE running MMseqs2/Foldseek. Default strict mode fails fast with ValueError; optional --quarantine-invalid-inputs mode isolates invalid queries to a separate INVALID_INPUT audit table excluded from valid cards and rescue denominators.",
+    "C2_genuine_external_cli_e2e": "Relabel A0A010Q8L1 (C. fioriniae, 32-species atlas direct model) strictly as a PDB/mmCIF format-equivalence regression fixture (not unseen external). Execute isolated empty-directory native Linux CLI E2E on genuine unseen-genus mature mmCIF queries (Blumeria graminis N1J564, 162 aa; Parastagonospora nodorum A0A7U2ES10, 208 aa) with explicit 0-overlap assertions against the 32-species atlas, plus deliberate invalid counterexamples (BAD_SEQ, BAD_N1J564, BAD_LEN, BAD_PREC_MAT, BAD_DUP_ID, BAD_MISSING_ID) verified to be rejected.",
+    "C3_rbh_recovery_restraint_and_detection_link": "Replace 'unit collapse / orthologs largely vanish / 14% retention / only comparative unit' wording with operational 'reduced recovery of strict 1:1 SSP RBH pairs' and descriptive median count ratio (14.0% = 27.5/197 across distinct species-pair panels, not longitudinal ortholog survival). Add exact cross-phylum fraction of expressed folded SSPs lacking 1:1 RBH that retain cross-phylum structural matches (R1/R2), report both unmatched and 1:1 matched p_diff plus exploratory BH15 q-values at order scale, and report covariate matching SMD table.",
+    "C4_full_replicate_expression_ledger": "Remove [:4] truncation by exporting a complete long-format 6-species full-replicate expression ledger (preserving all 9 early and 6 late samples of U. maydis GSE103876), verifying all 69,781 mapped genes' BSI and all 12 primary tier r_kk values directly from the long ledger in replay_v321_from_ledgers.py.",
+    "C5_fresh_minimal_venv_verification": "Add networkx>=3.1 to requirements_replay.txt, document Python vs native binary dependencies separately, and execute end-to-end replay --verify-coords --raw-expression --full-stats inside a brand-new minimal Python venv recording exact package versions and binary hashes.",
+    "C6_citation_leak_figures_tone_and_packaging": "Fix Introduction literal {c(['angelopoulos2024_crc'])} f-string omission with automatic full citation renumbering, add Gate 2 & Mutation 23 code-template leak detection, apply 5 visual figure polishes (Fig 1C/4C/4D/5B/6A/6C bold-italic & white bboxes), strip repetitive defensive caveats into concise Tools and Resources framing, add PLOS Computational Biology backup cover letter to AUTHOR_ARCHIVE, and freeze archive_v3_2_1/ while preserving all 7 prior frozen releases (v2.3..v3.2) untouched."
+  },
+  "fixed_seeds": {
+    "louvain_primary": 20261203,
+    "common_comm_bootstrap": 20261205,
+    "sasa_5fold_cv": 20263101,
+    "whole_transcriptome_bootstrap": 20261205
+  },
+  "post_hoc_status": "All V3.2.1 analyses are post-audit closeout diagnostics and software/documentation hardening; results do not alter core V2.3/V3.0 structural scores or claim prospective distribution-free error bounds."
+}

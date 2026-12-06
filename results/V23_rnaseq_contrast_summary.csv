@@ -1,0 +1,12 @@
+contrast_id,source_species,phylum,contrast_tier,n_mapped,n_nonbridge,n_expressed_inplanta,n_expressed_folded70,n_bsi_pos,n_bsi_neg,median_bsi,contrast_desc
+GSE103876_Aux_Biotroph,Umay,Basidiomycota,Auxiliary_Biotroph_EarlyLate,269,269,266,148,62,86,-0.141,Obligate biotroph maize tumor progression: early/mid biotrophy (1-4 dpi) vs late maturation (8-12 dpi)
+GSE103878_Aux_CIH_vs_Leaf,Cfru,Ascomycota,Auxiliary_InVitro_vs_Leaf,215,215,161,117,67,50,0.632,EXCLUDED from core BSI: in vitro cellophane infectious hyphae (36 h) vs infected apple leaf (48 h)
+GSE226813_Core,Mper,Basidiomycota,Core_Hemibiotroph,422,29,388,317,66,251,-2.467,"Green Broom (4 reps, 0.85-1.77% fungal) vs Necrotic Dry Broom (4 reps, 4.69-99.17% fungal)"
+GSE226813_TrimOutliers,Mper,Basidiomycota,Sensitivity_Trimmed,422,29,385,316,64,252,-2.911,"Green Broom (4 reps) vs middle-depth Necrotic Dry Broom (Nc_17C 44.5%, Nc_19C 50.7%)"
+GSE226814_Core,Mror,Basidiomycota,Core_Hemibiotroph,571,571,535,415,130,285,-0.858,Controlled pod inoculation 30 dpi (biotrophic) vs 60 dpi (necrotrophic)
+GSE226814_Field_Aux,Mror,Basidiomycota,Auxiliary_Field_Confounded,571,571,528,411,195,216,-0.079,"Field pods: Malformed (7 reps, Pound7/CATIE1000) vs Necrotic (4 reps, CATIE R7/R4; cultivar-confounded)"
+GSE33683_Core,Chig,Ascomycota,Core_Hemibiotroph,548,548,426,297,169,128,0.374,"Arabidopsis leaf infection: Biotrophic hyphae (BH, 40 hpi) vs biotrophy-to-necrotrophy switch (SW, 60 hpi)"
+GSE34632_Core,Cgra,Ascomycota,Core_Hemibiotroph,581,581,581,393,196,197,-0.01,"Maize leaf infection: Biotrophic phase (BP, 36 hpi) vs Necrotrophic phase (NP, 60 hpi)"
+GSE70094_Ci_Aux_RootMinusP,Cinc,Ascomycota,Auxiliary_Root_EarlyLate,438,438,364,246,108,138,-0.188,Root pathogen (minus-P): early (10 dpi) vs late (24 dpi) root colonization
+GSE70094_Ct_Aux_MinusP,Ctof,Ascomycota,Auxiliary_Endophyte_MinusP,611,611,493,359,135,224,-0.637,Beneficial root endophyte (phosphate-matched minus-P): early (10 dpi) vs late (24 dpi)
+GSE70094_Ct_Aux_PlusP,Ctof,Ascomycota,Auxiliary_Endophyte_PlusP,611,611,453,332,127,205,-1.024,Beneficial root endophyte (plus-P sensitivity): early (10 dpi) vs late (24 dpi)

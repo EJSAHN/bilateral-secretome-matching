@@ -1,0 +1,37 @@
+{
+  "title": "Bilateral structural matching reduces chimeric fold communities in pathogen secretomes (Atlas, Validated CLI, and Reproducible Release)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Ahn, Ezekiel",
+      "affiliation": "Sustainable Perennial Crops Laboratory, USDA-ARS, Beltsville, MD 20705, USA"
+    },
+    {
+      "name": "Baek, Insuck",
+      "affiliation": "Environmental Microbial and Food Safety Laboratory, USDA-ARS, Beltsville, MD 20705, USA"
+    },
+    {
+      "name": "Kim, Moon S.",
+      "affiliation": "Environmental Microbial and Food Safety Laboratory, USDA-ARS, Beltsville, MD 20705, USA"
+    },
+    {
+      "name": "Meinhardt, Lyndel W.",
+      "affiliation": "Sustainable Perennial Crops Laboratory, USDA-ARS, Beltsville, MD 20705, USA"
+    },
+    {
+      "name": "Magill, Clint",
+      "affiliation": "Department of Plant Pathology and Microbiology, Texas A&M University, College Station, TX 77843, USA"
+    }
+  ],
+  "keywords": [
+    "AlphaFold",
+    "effectors",
+    "plant pathology",
+    "protein clustering",
+    "comparative transcriptomics",
+    "fungi",
+    "oomycetes",
+    "empirical calibration"
+  ]
+}

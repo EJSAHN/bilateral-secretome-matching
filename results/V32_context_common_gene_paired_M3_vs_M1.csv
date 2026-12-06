@@ -1,0 +1,7 @@
+target_contrast,target_species,target_organ,n_common_M1_M3,M1_rho,M3_rho,delta_rho_M3_minus_M1,delta_rho_ci95_lo,delta_rho_ci95_hi,M1_mae,M3_mae,delta_mae_M3_minus_M1,delta_mae_ci95_lo,delta_mae_ci95_hi,M1_topQ_prec_pct,M3_topQ_prec_pct,delta_topQ_pp_M3_minus_M1,delta_topQ_ci95_lo_pp,delta_topQ_ci95_hi_pp
+GSE34632_Core,Cgra,foliar,363,0.2472,0.206,-0.0411,-0.1216,0.0412,1.405,1.6351,0.2301,0.1457,0.3159,36.26,38.19,1.92,-5.49,12.4
+GSE33683_Core,Chig,foliar,280,0.1384,0.2187,0.0803,-0.0226,0.1867,2.2925,2.2133,-0.0793,-0.1788,0.0195,37.14,42.86,5.71,-4.29,15.71
+GSE178879_Corb_Core,Corb,foliar,242,0.2513,0.2445,-0.0068,-0.1027,0.0903,1.7151,1.8477,0.1327,0.0146,0.251,35.0,41.33,6.33,-4.0,18.33
+GSE213960_Fgra_EarlySwitch,Fgra,foliar,266,-0.1154,-0.064,0.0514,-0.0571,0.1583,3.0106,2.8417,-0.1689,-0.2456,-0.0938,21.21,26.46,5.24,-2.15,14.7
+GSE70094_Ci_Aux_RootMinusP,Cinc,root,224,0.1696,0.0881,-0.0815,-0.242,0.0892,1.0313,1.213,0.1817,0.0591,0.3057,21.43,19.64,-1.79,-14.29,10.71
+GSE70094_Ct_Aux_MinusP,Ctof,root,313,0.0303,0.104,0.0737,-0.0491,0.199,1.478,1.4347,-0.0432,-0.1249,0.0354,25.9,23.08,-2.82,-12.82,6.78

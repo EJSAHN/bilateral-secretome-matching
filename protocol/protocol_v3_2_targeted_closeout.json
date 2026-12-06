@@ -1,0 +1,53 @@
+{
+  "protocol_version": "3.2_targeted_closeout",
+  "date_frozen": "2026-12-05",
+  "parent_protocol": "protocol_v3_1_audit_closeout.json",
+  "parent_protocol_sha256": "98a1a9291da33755b1ae6690fa35629f21e6b38a965d5a0f078e574755bdcf45",
+  "preserved_frozen_releases_sha256": {
+    "EXTERNAL_AI_REVIEW_PACK_v2.3.zip": "7da24bc6f6588d03215d9e6e438883f71f133b2089e5256a05e733d9ca739094",
+    "EXTERNAL_AI_REVIEW_PACK_v2.4.zip": "a95d7d8a0b23c4f5e1f6a42f4c94a65736d4e19553b089d8e5aa9e8f3a6fa5eb",
+    "EXTERNAL_AI_REVIEW_PACK_v2.4.1.zip": "f67f8d72fa77a351d83d0647de8855a2ca6b120ddb05e3eec48f4e7bb207a136",
+    "EXTERNAL_AI_REVIEW_PACK_v3.0.zip": "da4f676b1aeb29efac335ffd8d9815d34d3d4d2d2fb375b74643678e46a315e6",
+    "EXTERNAL_AI_REVIEW_PACK_v3.1.zip": "8b44f198265e8a7ec2abfff2aa76d6c4c565b9b08d42a18b231d8c87b0d98523"
+  },
+  "preserved_frozen_archives": [
+    "archive_v2_3",
+    "archive_v2_4",
+    "archive_v2_4_1",
+    "archive_v2_4_2_mpmi_safetynet",
+    "archive_v3_0",
+    "archive_v3_1"
+  ],
+  "evaluation_status_disclosure": "Post-audit targeted closeout. All new matched controls, unified Pareto controls, empirical threshold calibration diagnostics, and paired context evaluations are explicitly labeled as post-audit analyses. Completion criteria require reproducibility, mathematical/code accuracy, and calibrated claims, NEVER statistical significance in a desired direction.",
+  "fixed_seeds": {
+    "frozen_graph_louvain_primary": 20261203,
+    "frozen_graph_louvain_5seed_audit": [
+      20261203,
+      20261204,
+      20261205,
+      20261206,
+      20261207
+    ],
+    "pareto_random50_edge_drop": 20261205,
+    "common_community_paired_bootstrap_B10000": 20261205,
+    "whole_transcriptome_matched_bootstrap_B2000": 20261206,
+    "context_common_gene_paired_bootstrap_B5000": 20261206
+  },
+  "scope_of_v32_fixes": {
+    "V32_1": "Export complete reproducible whole-transcriptome inputs/ledgers (6 UniProt metadata/tier/expression tables, full-proteome & expressed RBH pairs with tie audit) and upgrade replay_v32_from_ledgers.py --full-stats to genuinely recompute all 6 B=10,000 common-community bootstraps, 16 empirical calibration rows, 5-fold SASA CV, context common-gene deltas, and whole-transcriptome summaries.",
+    "V32_2": "Re-specify whole-transcriptome contrast using operational no-SP/TM annotation labels, mature-length (35-350 aa) harmonization + precursor sensitivity, full-proteome-first RBH + top-hit tie exclusion, covariate/n-matched intracellular controls, scale x compartment interaction, leave-one-species-out sensitivities, and unit-collapse biological reframing (removing cis-rewiring / noise-ruled-out overclaims).",
+    "V32_3": "Rebrand conformal risk control strictly as empirical marginal-loss threshold calibration; explicitly report internal n=846 (+152 no-hit excluded), external n=668 (568 with top-1), repeated targets, annotated-reference re-ranking (35 R1 / 30 R2), marginal vs selective risk (R1 alpha=0.5% 0.449% vs 0.591%), 3-decimal thresholds (0.605, 0.520), CP95 alpha>=2% boundary, and cite Angelopoulos et al. (2024 ICLR).",
+    "V32_4": "Unify frozen graph builder across main analysis and Pareto/random50 controls (identical node order, undirected collapse, weights, non-isolated Louvain, R3 endpoint-excluding Jaccard -> R2=11.87%, R3=10.24%, R4=5.36% everywhere).",
+    "V32_5": "Report common M1 cap M3 gene-level paired deltas (topQ, rho, MAE) with B=5,000 paired CIs, separate genus-only / organ-only / genus+organ / genus+organ+lifestyle, expose single-source root targets, and distinguish +16.1 pp vs null from +4.66 pp vs M1.",
+    "V32_6": "Implement genuine mmCIF (_atom_site) parser in query_suss_atlas.py with PDB/mmCIF coordinate+sequence equivalence regression fixture, package self-contained compact atlas reference bundle, and pass true isolated empty-directory end-to-end CLI execution.",
+    "V32_7": "Fix disulfide conservation to separate exact target greedy bond (2,288) + shift1 (260) = 32.34% from 27 proximal aligned Cys-Cys (<=8.5 A, 0.34%, max 6.28 A), calibrate exact production greedy algorithm on 517 AFDB structures, split Both_Dark / Mixed / Both_Annotated, fix NMR A0A384J539 9/10 minTM, deduplicate refs 36/49, and add Angelopoulos 2024 + Spearman/Brown 1910.",
+    "V32_8": "Rebuild all 6 figures fixing all visual overlaps (1A, 2A, 2D, 3B, 3C, 4A, 4D, 5D, 6D), perform full linear first-mention readability rewrite, expand to 37 unit/regression tests covering all V3.2 regressions, run 8-gate + 22-mutation suite, and verify clean-unzip WITH --full-stats."
+  },
+  "unchanged_frozen_computations": [
+    "92,506 official TMalign.cpp structural alignments (V2.3)",
+    "1,172-pair exhaustive TM-align specificity panel (V2.4)",
+    "Frozen 32-species R1/R2/R3/R4 graph partitions (V2.3/V3.0)",
+    "5,712-row 11-contrast SSP GEO normalization & strict 1:1 RBH (V2.3/V3.0)",
+    "30-pair official 7EAU NMR alignments (V2.3)"
+  ]
+}

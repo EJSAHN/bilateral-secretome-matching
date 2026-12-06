@@ -1,0 +1,7 @@
+kingdom_group,seq_baseline,n_direct_plddt70,n_seq_union_hits,n_seq_union_orphans,n_rescued_aln50,pct_rescued_aln50,n_rescued_min50,pct_rescued_min50,n_rescued_3diaa,pct_rescued_3diaa
+Fungi_Unseen_Genera,V30_Legacy_UnconstrainedCov_max200,1148,844,304,208,68.42,156,51.32,116,38.16
+Fungi_Unseen_Genera,V31_Parity_Forward_cov50_max1000,1148,816,332,224,67.47,169,50.9,128,38.55
+Fungi_Unseen_Genera,V31_Parity_BidirSym_cov50_max1000,1148,837,311,209,67.2,156,50.16,114,36.66
+Oomycota_Outgroup,V30_Legacy_UnconstrainedCov_max200,297,73,224,70,31.25,37,16.52,35,15.62
+Oomycota_Outgroup,V31_Parity_Forward_cov50_max1000,297,58,239,78,32.64,42,17.57,41,17.15
+Oomycota_Outgroup,V31_Parity_BidirSym_cov50_max1000,297,67,230,69,30.0,35,15.22,32,13.91

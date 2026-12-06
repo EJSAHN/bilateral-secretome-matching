@@ -1,0 +1,29 @@
+NATIVE LINUX CLEAN-FOLDER CLI SMOKE TEST (--backend native --query-pdb-dir)
+EXIT CODE: 0
+TEST PROTEINS: ['A0A0K2FG16', 'A0A0K2FG21', 'A0A0K2FG26', 'A0A0K2FGB6', 'A0A0K2FGC7']
+======================================================================
+STDOUT:
+$HOME/.local/bin/mmseqs
+$HOME/.local/bin/foldseek
+/usr/bin/g++
+/usr/bin/python3
+LINUX_PYTHON=/tmp/suss_cli_smoke/venv/bin/python3
+  [NATIVE] Building Foldseek query DB from 5 PDB files...
+  [NATIVE] MMseqs2 Pairwise (internal parity: -s 7.5 -e 1e-3 -c 0.50 --cov-mode 0 --max-seqs 1000) query -> atlas...
+  [NATIVE] MMseqs2 3-Iter Profile (internal parity: -s 7.5 -e 1e-3 -c 0.50 --cov-mode 0 --max-seqs 1000) query -> atlas...
+  [NATIVE] Foldseek Type 1 (Global TM-align) query vs frozen 2,520 atlas DB...
+  [NATIVE] Foldseek Type 2 (Local 3Di+AA, E<=1e-3) query vs frozen 2,520 atlas DB...
+  [NATIVE] Foldseek Type 1 query vs 13 entity-checked RCSB PDB effector archetypes...
+  [NATIVE] Official TMalign.cpp (20220412) exact rescoring of candidate T1, T2, & PDB alignments...
+  Saved 5 Decoupled External Evidence Cards -> /tmp/suss_cli_smoke/smoke_cards.csv
+accession,species,short,genus,phylum,class,lifestyle,kingdom_group,gene_names,mature_len,cys_pct,mean_plddt,has_pfam_or_ipr,query_gene3d,query_supfam,seq_pw_hit,seq_prof3_hit,seq_union_hit,seq_union_hit_bidirectional_sym,best_seq_target,best_seq_evalue,struct_t1_aln50_hit,struct_t1_min50_hit,struct_t2_3diaa_hit,structure_only_rescue_aln50,structure_only_rescue_min50,structure_only_rescue_3diaa,structure_only_rescue_aln50_sym_seq,structure_only_rescue_min50_sym_seq,best_atlas_target,best_atlas_species,best_atlas_phylum,best_alntm,best_qtm,best_ttm,best_mintm,best_fident,best_min_cov,best_query_aligned_span,best_target_aligned_span,r1_best_target,r1_best_alntm,r1_best_mintm,r1_best_target_gene3d,assigned_R1_sf,assigned_R1_comm,R1_purity_status,r2_best_target,r2_best_alntm,r2_best_mintm,r2_best_target_gene3d,assigned_R2_comm,R2_purity_status,best_target_gene3d,best_target_supfam,best_pdb_chain,best_pdb_archetype,best_pdb_official_maxtm,best_pdb_official_mintm,struct_match_tier,ref_comm_annotation_support,usage_recommendation,inference_scope,expression_transfer_guidance
+SMOKE_Q1_A0A0K2FG16,Unknown,Query,Unknown,Unknown,Unknown,Unknown,Custom_Query,,237,6.75,,False,,,True,True,True,True,A0A0K2FG16,1.842e-173,True,True,True,False,False,False,False,False,A0A0K2FG16,Mper,Basidiomycota,1.0,1.0,1.0,1.0,1.0,1.0,1-237/237,1-237/237,A0A0K2FG16,1.0,1.0,2.60.110.10,SF0008,C0008,mixed_topology,A0A0K2FG16,1.0,1.0,2.60.110.10,C0009,mixed_topology,2.60.110.10,SSF49870,,,,,bilateral_minTM_supported,mixed_topology,CAUTION_MIXED_HUB_OR_PARTIAL_SPAN,Bilateral minTM match lands in a mixed-topology reference community; inspect alignment and domain boundaries before annotation transfer.,DO_NOT_EXTRAPOLATE_CROSS_GENUS_BSI_USE_STRUCTURAL_HYPOTHESIS_ONLY
+SMOKE_Q2_A0A0K2FG21,Unknown,Query,Unknown,Unknown,Unknown,Unknown,Custom_Query,,223,6.28,,False,,,True,True,True,True,A0A0K2FG21,7.074e-161,True,True,True,False,False,False,False,False,A0A0K2FG21,Mper,Basidiomycota,1.0,1.0,1.0,1.0,1.0,1.0,1-223/223,1-223/223,A0A0K2FG21,1.0,1.0,2.60.110.10,SF0008,C0008,mixed_topology,A0A0K2FG21,1.0,1.0,2.60.110.10,C0009,mixed_topology,2.60.110.10,SSF49870,,,,,bilateral_minTM_supported,mixed_topology,CAUTION_MIXED_HUB_OR_PARTIAL_SPAN,Bilateral minTM match lands in a mixed-topology reference community; inspect alignment and domain boundaries before annotation transfer.,DO_NOT_EXTRAPOLATE_CROSS_GENUS_BSI_USE_STRUCTURAL_HYPOTHESIS_ONLY
+SMOKE_Q3_A0A0K2FG26,Unknown,Query,Unknown,Unknown,Unknown,Unknown,Custom_Query,,158,7.59,,False,,,True,True,True,True,A0A0K2FG26,9.74e-107,True,True,True,False,False,False,False,False,A0A0K2FG26,Mper,Basidiomycota,1.0,1.0,1.0,1.0,1.0,1.0,1-158/158,1-158/158,A0A0K2FG26,1.0,1.0,2.60.110.10,SF0008,C0008,mixed_topology,A0A0K2FG26,1.0,1.0,2.60.110.10,C0009,mixed_topology,2.60.110.10,SSF49870,,,,,bilateral_minTM_supported,mixed_topology,CAUTION_MIXED_HUB_OR_PARTIAL_SPAN,Bilateral minTM match lands in a mixed-topology reference community; inspect alignment and domain boundaries before annotation transfer.,DO_NOT_EXTRAPOLATE_CROSS_GENUS_BSI_USE_STRUCTURAL_HYPOTHESIS_ONLY
+SMOKE_Q4_A0A0K2FGB6,Unknown,Query,Unknown,Unknown,Unknown,Unknown,Custom_Query,,239,6.69,,False,,,True,True,True,True,A0A0K2FGB6,1.079e-173,True,True,True,False,False,False,False,False,A0A0K2FGB6,Mper,Basidiomycota,1.0,1.0,1.0,1.0,1.0,1.0,1-239/239,1-239/239,A0A0K2FGB6,1.0,1.0,2.60.110.10,SF0008,C0008,mixed_topology,A0A0K2FGB6,1.0,1.0,2.60.110.10,C0009,mixed_topology,2.60.110.10,SSF49870,,,,,bilateral_minTM_supported,mixed_topology,CAUTION_MIXED_HUB_OR_PARTIAL_SPAN,Bilateral minTM match lands in a mixed-topology reference community; inspect alignment and domain boundaries before annotation transfer.,DO_NOT_EXTRAPOLATE_CROSS_GENUS_BSI_USE_STRUCTURAL_HYPOTHESIS_ONLY
+SMOKE_Q5_A0A0K2FGC7,Unknown,Query,Unknown,Unknown,Unknown,Unknown,Custom_Query,,230,6.96,,False,,,True,True,True,True,A0A0K2FGC7,1.2740000000000001e-166,True,True,True,False,False,False,False,False,A0A0K2FGC7,Mper,Basidiomycota,1.0,1.0,1.0,1.0,1.0,1.0,1-230/230,1-230/230,A0A0K2FGC7,1.0,1.0,2.60.110.10,SF0008,C0008,mixed_topology,A0A0K2FGC7,1.0,1.0,2.60.110.10,C0009,mixed_topology,2.60.110.10,SSF49870,,,,,bilateral_minTM_supported,mixed_topology,CAUTION_MIXED_HUB_OR_PARTIAL_SPAN,Bilateral minTM match lands in a mixed-topology reference community; inspect alignment and domain boundaries before annotation transfer.,DO_NOT_EXTRAPOLATE_CROSS_GENUS_BSI_USE_STRUCTURAL_HYPOTHESIS_ONLY
+6 /tmp/suss_cli_smoke/smoke_cards.csv
+
+======================================================================
+STDERR:
+

@@ -1,0 +1,17 @@
+{
+  "n_total_clean_ssps": 19560,
+  "precursor_len_min_actual": 55,
+  "precursor_len_max_actual": 350,
+  "mature_len_min_actual": 40,
+  "mature_len_max_actual": 335,
+  "n_ending_KDEL_or_HDEL_retained": 32,
+  "pct_ending_KDEL_or_HDEL_retained": 0.164,
+  "seq30_mmseqs_params_executed": "--min-seq-id 0.30 -c 0.50 --cov-mode 0",
+  "nr70_mmseqs_params_executed": "--min-seq-id 0.70 -c 0.85 --cov-mode 0",
+  "direct_afdb_count": 6685,
+  "direct_pass_plddt70_count": 2520,
+  "propagated_inclusive_pass_plddt70_count": 11875,
+  "atlas_pass_plddt70_count": 11875,
+  "seq30_rep_plddt_ge70_count": 11888,
+  "direct_override_rows_atlas_vs_rep_flag": 55
+}

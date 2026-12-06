@@ -1,0 +1,24 @@
+{
+  "protocol_version": "2.2",
+  "amends": "protocol_v2_1_amendment.json",
+  "amended_utc": "2026-12-04T22:23:17Z",
+  "seed": 20261203,
+  "closeout_scope": "Targeted V2.2 closeout addressing the 6 remaining findings from the V2.1 independent audit without invalidating verified GEO/RBH/IUT/cohesion infrastructure.",
+  "fixes": {
+    "V22_1_foldseek_alntm_off_by_one": {
+      "foldseek_commit": "5b7d26ed081f3ddd7c269331c08dc2e0ab29cb82",
+      "bug_mechanism": "TMaligner.cpp stores inclusive 0-based endpoints (qStartPos..qEndPos, dbStartPos..dbEndPos), whereas structureconvertalis.cpp OUTFMT_ALNTMSCORE computes normLen = min(qEndPos - qStartPos, dbEndPos - dbStartPos), under-counting aligned span by 1 (e.g. 48 instead of 49 on 7EAU_A self-alignment -> 49/48 = 1.020833).",
+      "corrected_definition": "Exact coordinate-level Zhang & Skolnick (2005) TMscore8_search on Foldseek CIGAR-aligned Ca pairs using true inclusive span L_norm_corr = min(qEnd - qStart + 1, tEnd - tStart + 1) with exact length-dependent d0(L_norm_corr). Zero clipping; strictly <= 1.000000 by mathematical invariant n_match <= L_norm_corr.",
+      "regression_controls": [
+        "7EAU_A self-49 -> 1.000000",
+        "6FUD_B vs 6G10_C (81 vs 83) -> 0.9712 == qTM",
+        "5ZNG_C vs 6FUD_B (gapped 62 vs 81) -> 0.7700 == qTM"
+      ]
+    },
+    "V22_2_pdb_candidate_vs_official_confirmed": "Separate Foldseek-screened candidates from standalone official /usr/bin/TMalign max(qTM,tTM) >= 0.50 and min(qTM,tTM) >= 0.50 confirmed hits; evaluate all non-top PDB targets for borderline queries.",
+    "V22_3_nmr_fixed_pair_30": "Report fixed-pair official /usr/bin/TMalign results across all 30 query x 10-model pairs (A0AAE0DBQ7 singleton 10/10 both; SF0016 A0A384J539 10/10 maxTM, 9/10 minTM; A0A9P5EVQ9 singleton 8/10 maxTM, 0/10 minTM) separately from Foldseek search detection rate.",
+    "V22_4_uniform_b10000_and_flag_rename": "Upgrade H3 median & max stratified permutations from B_sub=2000 to uniform B=10,000 across all 21 comparisons (one-sided positive concordance stated explicitly); rename cohort flag representative_pass_plddt70 -> atlas_pass_plddt70 alongside true seq30_rep_plddt_ge70.",
+    "V22_5_prose_and_figure_polish": "Apply calibrated observational wording (did not support excess divergence; remove causal paralog-rewiring attribution for Direct-20; fungal/oomycete effector chains; 8 species-specific matrices from 7 GEO series; n_verified_pool=60 vs n_cited=59) and fix Fig 1C/2C/4B/4C labels.",
+    "V22_6_self_contained_review_zip": "Bundle cover letter DOCX, Fig 1-4 vector PDFs, requirements_replay.txt, requirements_full.txt, and SHA256_MANIFEST.txt into EXTERNAL_AI_REVIEW_PACK_v2.2.zip and verify end-to-end replay + 16 tests + 8 gates + 22 mutations inside a clean unzipped directory."
+  }
+}

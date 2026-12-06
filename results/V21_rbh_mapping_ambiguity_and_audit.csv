@@ -1,0 +1,10 @@
+dataset,source_species,pass_name,n_strict_1to1_rbh,n_fwd_bitscore_ties_excluded,n_rev_bitscore_ties_excluded,n_one_way_non_rbh_excluded,n_fwd_raw_hits,n_fwd_unique_queries,n_overlap_with_passA_removed,n_final_bridge,n_geo_matched
+GSE34632,Cgra,exact_OLN,581,0,0,0,,,,,
+GSE70094_Ci,Cinc,exact_OLN,438,0,0,0,,,,,
+GSE70094_Ct,Ctof,exact_OLN,611,0,0,0,,,,,
+GSE103876,Umay,exact_OLN,269,0,0,0,,,,,
+GSE226814,Mror,same_species_CDS_RBH,571,0,11,101,1003.0,672.0,,,
+GSE226813,Mper,direct_Mper_RBH,29,1,2,6,112.0,35.0,,,
+GSE226813,Mper,full_source_sister_Mror_RBH_bridge,407,6,17,164,1290.0,571.0,14.0,393.0,
+GSE33683,Chig,EnsemblFungi_longest_isoform_RBH,548,0,1,12,562.0,560.0,,,548.0
+GSE103878,Cfru,transcript_6frame_RBH_auxiliary,215,0,0,0,218.0,215.0,,,

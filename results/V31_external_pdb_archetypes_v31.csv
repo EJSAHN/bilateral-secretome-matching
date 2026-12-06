@@ -1,0 +1,9 @@
+kingdom_group,best_pdb_archetype,pdb_validation_role,n_hits,n_min50,n_seq_orphans_v31_fwd,max_tm,genera_detected
+Fungi_Unseen_Genera,Cerato-platanin,cross_genus_structural_candidate,17,13,0,0.9876,Aspergillus; Blumeria; Heterobasidion; Leptosphaeria; Microbotryum; Parastagonospora; Phakopsora; Tilletia
+Fungi_Unseen_Genera,LARS,same_genus_or_synonym_pdb_positive_control,1,1,1,0.5792,Leptosphaeria
+Fungi_Unseen_Genera,NLP,cross_genus_structural_candidate,6,5,1,0.9586,Aspergillus; Leptosphaeria; Parastagonospora
+Fungi_Unseen_Genera,SnTox3,cross_genus_structural_candidate,2,0,2,0.5583,Blumeria
+Fungi_Unseen_Genera,SnTox3,same_genus_or_synonym_pdb_positive_control,1,1,1,0.8271,Parastagonospora
+Oomycota_Outgroup,Cerato-platanin,cross_genus_structural_candidate,1,0,0,0.691,Phytophthora
+Oomycota_Outgroup,LysM,cross_genus_structural_candidate,1,1,0,0.617,Phytophthora
+Oomycota_Outgroup,NLP,cross_genus_structural_candidate,1,1,0,0.856,Phytophthora

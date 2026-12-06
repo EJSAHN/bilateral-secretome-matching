@@ -1,0 +1,4 @@
+mode,n_directed_cp_edges,n_unique_cp_pairs,n_unique_both_dirs,n_unique_pw_visible,n_unique_prof3_or_id25_only,n_unique_suss_vs_union,pct_unique_suss_vs_pw,pct_unique_suss_vs_prof3,pct_unique_suss_vs_union,max_alntm_exact_inclusive,max_mintm_exact
+Type1_GlobalTMalign_alnTM50_cov50,20829,10648,10181,411,575,9662,95.93,90.79,90.74,0.984545,0.963539
+Type1_GlobalTMalign_minTM50_cov50,10513,5318,5195,327,417,4574,93.59,86.1,86.01,0.984545,0.963539
+Type2_Local3DiAA_alnTM50_cov50_E1e-3,5063,2691,2372,407,556,1728,82.98,64.29,64.21,0.984979,0.952639

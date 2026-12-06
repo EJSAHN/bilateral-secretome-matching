@@ -1,0 +1,293 @@
+{
+  "protocol_version": "3.0_transferability_and_mechanistic_upgrade",
+  "created_utc": "2026-12-05T16:12:00Z",
+  "parent_protocols": [
+    "protocol_v1.json",
+    "protocol_v2_amendment.json",
+    "protocol_v2_1_amendment.json",
+    "protocol_v2_2_amendment.json",
+    "protocol_v2_3_amendment.json",
+    "protocol_v2_4_specificity_upgrade.json",
+    "protocol_v2_4_1_closeout.json"
+  ],
+  "frozen_base_invariants": {
+    "preserve_untouched_archives": [
+      "archive_v2_3",
+      "EXTERNAL_AI_REVIEW_PACK_v2.3.zip",
+      "archive_v2_4",
+      "EXTERNAL_AI_REVIEW_PACK_v2.4.zip",
+      "archive_v2_4_1",
+      "EXTERNAL_AI_REVIEW_PACK_v2.4.1.zip",
+      "archive_v2_4_2_mpmi_safetynet"
+    ],
+    "do_not_recompute_verified_v23_base": true,
+    "frozen_thresholds_for_external_validation": {
+      "plddt_cutoff": 70.0,
+      "seq_union_evalue": 0.001,
+      "seq_union_profile_iters": 3,
+      "tm1_alntm_cutoff": 0.5,
+      "tm1_mintm_cutoff": 0.5,
+      "tm1_cov_cutoff": 0.5,
+      "tm2_3diaa_evalue": 0.001,
+      "tm2_alntm_cutoff": 0.5,
+      "zero_posthoc_threshold_tuning": true
+    },
+    "base_seed": 20261203,
+    "v30_analysis_seeds": {
+      "bridge_chimerism_louvain": 20261203,
+      "bridge_chimerism_h3_perm_B10000": 20263001,
+      "biophysics_bootstrap_B5000": 20263002,
+      "rnaseq_split_half_B1000": 20263003,
+      "phylo_decay_perm_B10000": 20263004,
+      "external_val_bootstrap_B5000": 20263005
+    }
+  },
+  "module_1_partial_domain_bridge_chimerism": {
+    "hypothesis": "Aligned-span (alnTM >= 0.50) single-graph Louvain clustering induces partial-domain bridge chimerism that merges distinct CATH topologies into mega-communities, reducing annotation purity and attenuating or distorting downstream cross-phylum expression concordance.",
+    "nested_regimes_on_exact_2520_direct_plddt70": [
+      {
+        "id": "R1_alnTM_Louvain_res1",
+        "edge_rule": "alntm_exact_inclusive >= 0.50 & cov >= 0.50",
+        "graph_filter": "none",
+        "resolution": 1.0
+      },
+      {
+        "id": "R2_minTM_Louvain_res1",
+        "edge_rule": "mintm_exact >= 0.50 & cov >= 0.50",
+        "graph_filter": "none",
+        "resolution": 1.0
+      },
+      {
+        "id": "R3_minTM_BridgePruned_res1",
+        "edge_rule": "mintm_exact >= 0.50 & cov >= 0.50",
+        "graph_filter": "remove_edges_with_jaccard_lt_0.10_if_both_deg_ge_3",
+        "resolution": 1.0
+      },
+      {
+        "id": "R4_3DiAA_Local_Louvain_res1",
+        "edge_rule": "type2_local_3DiAA_E1e-3 & alntm_exact_inclusive >= 0.50 & cov >= 0.50",
+        "graph_filter": "none",
+        "resolution": 1.0
+      }
+    ],
+    "metrics": [
+      "direct_union_orphan_rescue_pct",
+      "n_communities_ge2_one_unique_hsf",
+      "n_mixed_hsf_communities",
+      "n_mixed_topology_communities",
+      "member_weighted_topology_purity",
+      "bridge_edge_length_ratio_and_asymmetry_anatomy",
+      "h3_cross_phylum_bsi_spearman_rho_and_B10000_strat_p"
+    ],
+    "purity_missingness_rule": "Communities with <2 eligible one-unique-HSF direct members MUST have purity = NaN (indeterminate), never 1.0."
+  },
+  "module_2_3d_core_vs_surface_biophysics": {
+    "source_structures": "All 2,520 direct AlphaFold DB v6 mature chains (exact post-signal-peptide coordinates matching V23_mature_ca_manifest.csv).",
+    "sasa_definition": "Shrake-Rupley atomic SASA (BioPython) normalized by Tien et al. (2013) theoretical max ASA: buried_core (RSA < 0.20) vs solvent_exposed_surface (RSA >= 0.20).",
+    "computed_features": [
+      "buried_core_frac",
+      "mean_rsa",
+      "surface_net_charge_pH70",
+      "surface_net_charge_pH55_apoplastic",
+      "surface_charge_density_pH55",
+      "surface_hydrophobicity_kd",
+      "core_hydrophobicity_kd",
+      "n_disulfide_bonds_3d_3A",
+      "radius_of_gyration_ca",
+      "compactness_rg_over_L13",
+      "disordered_tail_frac_plddt_lt70"
+    ],
+    "hypotheses": [
+      "H_biophys_1: Across cross-phylum SUSS pairs (minTM >= 0.50, seq-union missed), aligned buried-core residues exhibit higher sequence identity and lower C-alpha displacement than aligned solvent-exposed surface residues.",
+      "H_biophys_2: Surface physicochemical divergence (|delta surface_charge_density_pH55|, |delta surface_hydrophobicity|, disulfide-count difference) is larger than buried-core structural divergence and is tested for association with expression-stage divergence (|delta BSI|).",
+      "H_biophys_3: Annotated conserved apoplastic/enzyme scaffolds vs unannotated dark-matter SUSS folds are compared on biophysical compactness, disulfide density, apoplastic charge, and cross-phylum expression concordance."
+    ]
+  },
+  "module_3_expanded_rnaseq_reliability_and_phylo_decay": {
+    "existing_replicated_contrasts": [
+      "GSE226813_Core (M. perniciosa, Basidiomycota/Agaricales, cacao, 4+4 reps)",
+      "GSE226814_Core (M. roreri, Basidiomycota/Agaricales, cacao controlled 30 vs 60 dpi, 3+3 reps)",
+      "GSE226814_Field_Aux (M. roreri field pods, cultivar-confounded aux)",
+      "GSE34632_Core (C. graminicola, Ascomycota/Sordariomycetes/Glomerellales, maize, 3+3 reps)",
+      "GSE33683_Core (C. higginsianum, Ascomycota/Sordariomycetes/Glomerellales, Arabidopsis, 3+3 reps)",
+      "GSE70094_Ci_Aux_RootMinusP (C. incanum, Ascomycota/Glomerellales, root, 3+3 reps)",
+      "GSE70094_Ct_Aux_MinusP (C. tofieldiae, Ascomycota/Glomerellales, endophyte -P, 3+3 reps)",
+      "GSE70094_Ct_Aux_PlusP (C. tofieldiae, Ascomycota/Glomerellales, endophyte +P, 3+3 reps)",
+      "GSE103876_Aux_Biotroph (U. maydis, Basidiomycota/Ustilaginales, maize tumor, 3+3 reps)"
+    ],
+    "new_verified_inplanta_contrasts": [
+      {
+        "contrast_id": "GSE178879_Corb_Core",
+        "species": "Colletotrichum orbiculare",
+        "short": "Corb",
+        "phylum": "Ascomycota",
+        "class_order": "Sordariomycetes/Glomerellales",
+        "tier": "Core_Hemibiotroph_Expanded",
+        "early_cols": [
+          "Co_3DPI.1",
+          "Co_3DPI.2",
+          "Co_3DPI.3"
+        ],
+        "late_cols": [
+          "Co_7DPI.1",
+          "Co_7DPI.2",
+          "Co_7DPI.3"
+        ],
+        "ctrl_cols": [
+          "Co_C.1",
+          "Co_C.2",
+          "Co_C.3"
+        ],
+        "mapping_method": "exact_OLN_stripped_isoform (Cob_v*)",
+        "host": "Nicotiana benthamiana"
+      },
+      {
+        "contrast_id": "GSE213960_Fgra_EarlySwitch",
+        "species": "Fusarium graminearum",
+        "short": "Fgra",
+        "phylum": "Ascomycota",
+        "class_order": "Sordariomycetes/Hypocreales",
+        "tier": "Expanded_Order_EarlySwitch",
+        "early_cols": [
+          "24hpi_rep1",
+          "24hpi_rep2",
+          "24hpi_rep3"
+        ],
+        "late_cols": [
+          "48hpi_rep1",
+          "48hpi_rep2",
+          "48hpi_rep3"
+        ],
+        "ctrl_cols": [
+          "0hpi_rep1",
+          "0hpi_rep2",
+          "0hpi_rep3"
+        ],
+        "mapping_method": "exact_OLN_T_to_G (FGRAMPH1_01T<->01G)",
+        "host": "Triticum aestivum",
+        "normalization_note": "Author-supplied TPM matrix transformed as log2(TPM + 1); explicitly flagged separately from raw-count CPM contrasts."
+      },
+      {
+        "contrast_id": "GSE81756_Lmac_ExternalHeldOut",
+        "species": "Leptosphaeria maculans",
+        "short": "Lmac",
+        "phylum": "Ascomycota",
+        "class_order": "Dothideomycetes/Pleosporales",
+        "tier": "External_Unseen_Genus_Hemibiotroph",
+        "early_samples": [
+          "GSM2175148_Inoculated_cotyledons_rep1",
+          "GSM2175149_Inoculated_cotyledons_rep2",
+          "GSM2175141_Symptomless_stem_tissues"
+        ],
+        "late_samples": [
+          "GSM2175142_Necrotic_stem_tissues",
+          "GSM2175152_Inoculated_stems_rep1",
+          "GSM2175153_Inoculated_stems_rep2"
+        ],
+        "primary_paired_contrast": "Symptomless_stem_vs_Necrotic_stem (single pooled samples) AND replicated Inoculated_cotyledons_rep1/2 vs Inoculated_stems_rep1/2 (fungal-only CPM from Unique transcript reads); both reported transparently.",
+        "mapping_method": "exact_OLN_case_insensitive (Lema_P*)",
+        "host": "Brassica napus"
+      }
+    ],
+    "reliability_ceiling": "For every contrast with >=2 biological replicates per stage, compute all balanced split-half (or B=1,000 random split-half) correlations of community-mean BSI and Spearman-Brown reliability r_SB = 2*r/(1+r); report both raw rho and disattenuated rho_disatt = rho / sqrt(r_SB_x * r_SB_y).",
+    "out_of_species_transfer_benchmark": "Compare Sequence-Union-only vs Structure-added (R1 alnTM vs R2 minTM pure-fold) transfer of gene/community BSI onto held-out pathogens, reporting coverage (fraction of expressed genes predicted), abstention rate, Spearman rho, MAE, and top-quartile biotrophic recall on BOTH covered-only and full-denominator cohorts."
+  },
+  "module_4_zero_leakage_external_validation_and_query_tool": {
+    "strict_zero_overlap_rule": "Zero genera shared with the 32-species development atlas; frozen V2.4.1 reference DB, sequence profiles, thresholds, and community purity annotations; zero threshold tuning; unassigned proteins retained in full denominators.",
+    "af2_independence_caveat": "External taxonomic validation tests pipeline and atlas transferability to unseen genera; it does NOT establish independence from AlphaFold2's underlying PDB structural training corpus.",
+    "unseen_fungal_proteomes_8genera": [
+      {
+        "phylum": "Ascomycota",
+        "class": "Leotiomycetes",
+        "lifestyle": "Biotroph",
+        "short": "Bgra",
+        "species": "Blumeria graminis f. sp. hordei",
+        "proteome_id": "UP000015441"
+      },
+      {
+        "phylum": "Ascomycota",
+        "class": "Dothideomycetes",
+        "lifestyle": "Hemibiotroph",
+        "short": "Lmac",
+        "species": "Leptosphaeria maculans",
+        "proteome_id": "UP000002668"
+      },
+      {
+        "phylum": "Ascomycota",
+        "class": "Dothideomycetes",
+        "lifestyle": "Necrotroph",
+        "short": "Pnod",
+        "species": "Parastagonospora nodorum",
+        "proteome_id": "UP000663193"
+      },
+      {
+        "phylum": "Ascomycota",
+        "class": "Eurotiomycetes",
+        "lifestyle": "Saprotroph",
+        "short": "Anid",
+        "species": "Aspergillus nidulans",
+        "proteome_id": "UP000000560"
+      },
+      {
+        "phylum": "Basidiomycota",
+        "class": "Pucciniomycetes",
+        "lifestyle": "Biotroph",
+        "short": "Ppac",
+        "species": "Phakopsora pachyrhizi",
+        "proteome_id": "UP001153365"
+      },
+      {
+        "phylum": "Basidiomycota",
+        "class": "Exobasidiomycetes",
+        "lifestyle": "Biotroph",
+        "short": "Tlae",
+        "species": "Tilletia laevis",
+        "proteome_id": "UP000836404"
+      },
+      {
+        "phylum": "Basidiomycota",
+        "class": "Microbotryomycetes",
+        "lifestyle": "Biotroph",
+        "short": "Msil",
+        "species": "Microbotryum silenes-dioicae",
+        "proteome_id": "UP000249464"
+      },
+      {
+        "phylum": "Basidiomycota",
+        "class": "Agaricomycetes",
+        "lifestyle": "Hemibiotroph",
+        "short": "Hirr",
+        "species": "Heterobasidion irregulare",
+        "proteome_id": "UP000030671"
+      }
+    ],
+    "cross_kingdom_oomycete_outgroup_2genera": [
+      {
+        "phylum": "Oomycota",
+        "class": "Oomycetes",
+        "lifestyle": "Hemibiotroph",
+        "short": "Psoj",
+        "species": "Phytophthora sojae",
+        "proteome_id": "UP000002640"
+      },
+      {
+        "phylum": "Oomycota",
+        "class": "Oomycetes",
+        "lifestyle": "Biotroph",
+        "short": "Hara",
+        "species": "Hyaloperonospora arabidopsidis",
+        "proteome_id": "UP000011713"
+      }
+    ],
+    "query_tool_cli": "code/query_suss_atlas.py \u2014 outputs per-protein Evidence Cards with Sequence-Union status, official TMalign.cpp alnTM/minTM, verified PDB effector match, R1/R2 community & purity tier, calibrated abstention flag, and scoped expression evidence.",
+    "zero_event_ci_rule": "Carry forward V241-1 verbatim: whenever n_fp == 0, record NaN CI bounds + ci_status='NA_zero_event_bootstrap_degenerate' (never [0, 0], never independent-Bernoulli binomial CI)."
+  },
+  "manuscript_restructuring_plan": {
+    "target_journals": [
+      "eLife (Research Article / Tools and Resources)",
+      "PLOS Biology / Genome Biology / PLOS Pathogens",
+      "MPMI (preserved separately as V2.4.2 safety net)"
+    ],
+    "audit_separation": "Move internal V1-V2.4.1 version history and bug-fix provenance cleanly into a dedicated Supplementary Reproducibility & Audit Dossier; focus main text on clear biological questions, quantitative transferability principles, mechanistic structural biophysics, external unseen-taxa validation, and the reusable atlas query resource."
+  }
+}

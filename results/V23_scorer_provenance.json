@@ -1,0 +1,17 @@
+{
+  "upstream_source": "code/third_party/TMalign.cpp",
+  "upstream_version": "TM-align 20220412 (Zhang & Skolnick 2005)",
+  "upstream_sha256": "c68bb4ddc4f6162b2aa53fafb53ed8007eb3f24c21e62ced18a93604742fb013",
+  "wrapper_source": "code/v23_official_tmscore8_scorer.cpp",
+  "wrapper_sha256": "2dffb3293eb2c8ef5bb0942f9eefcf63a9d946f1f84baa03efa9b291be64edde",
+  "compile_command": "g++ -O3 -fopenmp -std=c++17 code/v23_official_tmscore8_scorer.cpp -o v23_scorer",
+  "compiler_version": "g++ (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0",
+  "compiled_binary_sha256": "a65a88875c7ce2a3d30ceeab5fbdb71606d70c09aa0e9e3fe1d4707edd684a69  /dev/shm/v23_work/v23_scorer",
+  "foldseek_version_commit": "5b7d26ed081f3ddd7c269331c08dc2e0ab29cb82",
+  "simplify_step": 1,
+  "fixture_coords_sha256": "926ccdfdbc77a306898cf631a458ed4352048253010f0dee4d3ed6ee61a1555a",
+  "fixture_pairs_sha256": "8c67aeea0c0aacdf28a72bdc18ba384a5a2c73490db6cf4513168be67ae1512a",
+  "fixture_expected_sha256": "7d081ff32452c5436d245f41c11a2e020a8d45ee3d2b71bca8dfd4fc60656608",
+  "mature_ca_coords_gz_sha256": "1c4067f4a15eedf5ee79f55d2acd0cb8e6aba3c1b749f89b86952eed79e1c2c7",
+  "mature_ca_manifest_sha256": "cd7b1430937c2980a14110c1e7f2242f4c1f77e0d2b10c34c4837f5ee299f360"
+}

@@ -1,0 +1,9 @@
+feature,n_matched_pairs,dark_matched_median,annotated_matched_median,mwu_p_matched
+mature_len,803,158.0,163.0,0.34475661312172945
+mean_plddt,803,83.23,83.345,0.5051916288866156
+cys_pct,803,2.703,2.247,0.03558839118383687
+buried_core_frac,803,0.3755,0.3652,0.018012893249959503
+disulfide_density_per_100aa,803,0.995,0.8929,0.05517915249716399
+hydro_contrast_core_minus_surf,803,1.9399,1.8135,9.592086791524096e-06
+surface_pos_frac_pH55,803,0.1273,0.117,0.0009380116921120122
+surface_net_charge_pH55,803,-1.41,-1.785,0.33480179122386244

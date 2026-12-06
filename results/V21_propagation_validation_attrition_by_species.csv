@@ -1,0 +1,11 @@
+short,genus,phylum,n_sampled,n_member_fetched,n_rep_ready,n_aligned_pairs,n_both_plddt70,n_pass_maxtm50_all_aligned,n_pass_maxtm50_both70,n_pass_mintm50_both70,med_maxtm_both70,unaligned_reasons
+Csub,Colletotrichum,Ascomycota,15,15,14,14,14,14,14,14,0.8228,rep_pdb_download_failed:1
+Ckah,Colletotrichum,Ascomycota,15,15,15,15,14,14,14,14,0.8507,
+Cgra,Colletotrichum,Ascomycota,15,15,15,15,14,15,14,14,0.9142,
+Chig,Colletotrichum,Ascomycota,15,15,15,15,14,15,14,14,0.8995,
+Pory,Pyricularia,Ascomycota,15,15,14,14,13,14,13,13,0.9093,rep_pdb_download_failed:1
+Fgra,Fusarium,Ascomycota,15,8,14,7,7,7,7,7,0.8485,member_pdb_download_failed:7; rep_pdb_download_failed:1
+Aost,Armillaria,Basidiomycota,15,15,14,14,14,14,14,14,0.8709,rep_pdb_download_failed:1
+Umay,Ustilago,Basidiomycota,15,15,13,13,12,13,12,11,0.878,rep_pdb_download_failed:2
+Pgra,Puccinia,Basidiomycota,15,15,14,14,12,13,12,12,0.8514,rep_pdb_download_failed:1
+Bcin,Botrytis,Ascomycota,15,15,14,14,13,14,13,12,0.9418,rep_pdb_download_failed:1

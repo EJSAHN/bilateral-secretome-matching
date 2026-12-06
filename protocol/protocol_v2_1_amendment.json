@@ -1,0 +1,17 @@
+{
+  "protocol_id": "P23-2026-V2.1-AUDIT-CLOSURE",
+  "parent_protocol_v1_sha256": "82ac3b29b8ac48e130949119895c52ec7d45afd71e3be92eba8aabe384ff922e",
+  "parent_protocol_v2_sha256": "a9395d333a19ed2ea80079fbd00ae1ae91faf49960df07b44793f64bc9160d41",
+  "created_utc": "2026-12-04T16:56:49Z",
+  "fixes": {
+    "A1_TM_gt_1_root_cause": "Diagnosed Foldseek --alignment-type 1 default approximate TM-score (--exact-tmscore 0, issue #578) producing values 1.001-1.009; re-ran verified reference search with --exact-tmscore 1 --tmalign-fast 0 AND verified all hits + base-graph boundary pairs directly with official /usr/bin/TMalign (Zhang & Skolnick 2005); zero clamping applied.",
+    "A2_7EAU_NMR_models": "Explicitly enforced MODEL 1 extraction (altLoc in {' ', 'A'}, unique (chain, resseq, icode, atom) assertion -> exactly 49 observed CA residues) AND evaluated all 10 NMR models individually.",
+    "B_IUT_species_balanced_estimand": "Matched IUT null distribution exactly to the species-balanced observed estimand by drawing k_{f,s} genes per species s without replacement within each species' expressed folded SSP pool; removed gene-as-replicate absolute-zero t-test q_0 claim for SF0002.",
+    "C_cohesion_BH_and_disjoint_null": "Applied BH-FDR across 4 dual-phase tests and all 8 cohesion tests (dual-phase + span), added exact disjoint-partition label-permutation sensitivity (B=5,000), and lowered interpretation to exploratory within-fold similarity.",
+    "D_methods_code_provenance_sync": "Synchronized Methods verbatim with executed code (precursor 30-350 aa, mature >= 40 aa, no KDEL/HDEL regex filter [count disclosed], seq30 -c 0.50); fixed direct_AFDB case bug and separated member vs representative provenance columns.",
+    "E_RBH_ties_passB_OLN": "Enforced bitscore-only tie exclusion, full-source Mper<->Mror RBH prior to Pass A removal (with delta ledger), and NA sequence metrics / is_rbh=False for exact OLN rows.",
+    "F_H1_union_strict_and_attrition": "Defined mutually exclusive Figure 1B categories using Sequence Union (Pairwise U Profile-3; 9,829 + 575 + 412 = 10,816), exported separate strict minTM>=0.50 pair ledger (6,168 pairs), and audited species-level propagation validation attrition including Csub/Ckah=0.",
+    "G_calibrated_null_interpretation": "Calibrated H2/H3 negative wording, decomposed Direct-AFDB-Only 20-SF sensitivity (rho=0.496 vs 0.159 on identical 20 SFs), relabeled 16 genus-lifestyle strata, and limited GSE226813 42.4x statement to host-read dilution.",
+    "H_Skolnick_DOI_and_replay": "Fixed Zhang & Skolnick (2005) missing co-author, fixed RCSB pdbx_database_id_DOI key (3M3G explicitly marked no primary DOI listed), and added standalone ledger-only replay_v21_from_ledgers.py + accession atlas + H2 count matrix."
+  }
+}

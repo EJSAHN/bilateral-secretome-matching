@@ -1,0 +1,15 @@
+{
+  "n_internal_direct_unique_cath": 998,
+  "n_internal_cal_with_cross_genus_hit": 846,
+  "n_internal_annotated_no_hit_excluded": 152,
+  "max_internal_target_reuse_R1": 51,
+  "max_internal_target_reuse_R2": 35,
+  "n_external_unique_cath_universe": 668,
+  "n_external_with_annotated_ref_top1_R1": 568,
+  "n_external_with_annotated_ref_top1_R2": 568,
+  "n_ext_target_reranked_vs_prod_all_R1": 35,
+  "n_ext_target_reranked_vs_prod_all_R2": 30,
+  "n_ext_target_reranked_vs_prod_ge050_R1": 35,
+  "n_ext_target_reranked_vs_prod_ge050_R2": 18,
+  "non_exchangeability_caveat": "Internal leave-one-genus-out fungi and curated external fungal/oomycete genera violate exchangeability and exhibit repeated targets (max 51 R1, 35 R2) and asymmetric no-hit inclusion; results document empirical calibration on a previously inspected external cohort, not distribution-free guarantees."
+}

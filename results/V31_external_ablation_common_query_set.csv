@@ -1,0 +1,9 @@
+comparison_slice,n_queries,n_same_hsf,pct_same_hsf,n_same_top_diff_hsf,n_diff_top_error,pct_diff_top_error,ci_status_diff_top
+Common_R1_and_R2_Evaluable__Evaluated_by_R1,486,482,99.18,2,2,0.41,positive_event_observed
+Common_R1_and_R2_Evaluable__Evaluated_by_R2,486,485,99.79,1,0,0.0,NA_zero_event_bootstrap_degenerate
+Common_R1_and_R2_SameTarget__Evaluated_by_R1_eq_R2,287,287,100.0,0,0,0.0,NA_zero_event_bootstrap_degenerate
+Common_R1_and_R2_ChangedTarget__Evaluated_by_R1,199,195,97.99,2,2,1.01,positive_event_observed
+Common_R1_and_R2_ChangedTarget__Evaluated_by_R2,199,198,99.5,1,0,0.0,NA_zero_event_bootstrap_degenerate
+R1_Only_Evaluable_Dropped_by_minTM,47,44,93.62,1,2,4.26,positive_event_observed
+R2_Only_Evaluable_New_Annotated_Target_Under_minTM,13,12,92.31,1,0,0.0,NA_zero_event_bootstrap_degenerate
+Best_Target_R2_else_R1_Full_Union_Split,540,535,99.07,3,2,0.37,positive_event_observed

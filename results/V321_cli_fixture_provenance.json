@@ -1,0 +1,56 @@
+[
+  {
+    "fixture_id": "A0A0K2FG16",
+    "role": "atlas_self_match_and_pdb_mmcif_equivalence_control",
+    "species": "Moniliophthora perniciosa",
+    "genus": "Moniliophthora",
+    "in_32sp_atlas_accession": true,
+    "in_32sp_atlas_genus": true,
+    "mature_len": 237,
+    "pdb_sha256": "9ff29725045c6bb153311043c667e6e0f0eaf9b15b69a0d17ab6ca8e2ada4d1f",
+    "cif_sha256": "6e8d53d3c1a9d0e225e1be1bffe4eccde22587b1877427438d2fc7e14c8177e3",
+    "pdb_vs_cif_max_abs_diff_A": 0.0
+  },
+  {
+    "fixture_id": "A0A010Q8L1",
+    "role": "pdb_mmcif_format_parsing_regression_and_precursor_mismatch_control",
+    "species": "Colletotrichum fioriniae",
+    "genus": "Colletotrichum",
+    "in_32sp_atlas_accession": true,
+    "in_32sp_atlas_genus": true,
+    "precursor_len": 338,
+    "mature_len": 319,
+    "signal_end": 19,
+    "cif_sha256": "d7e3e0302bd4187f978926d9fda71b8249875d1e2e41b09465175037231b2558",
+    "note": "Explicitly labeled as 32-species atlas member; used ONLY for PDB/mmCIF parser parity and precursor-vs-mature rejection testing, NOT external generalization."
+  },
+  {
+    "fixture_id": "N1J564",
+    "role": "genuine_unseen_external_genus_cli_e2e",
+    "species": "Blumeria graminis f. sp. hordei",
+    "genus": "Blumeria",
+    "in_32sp_atlas_accession": false,
+    "in_32sp_atlas_genus": false,
+    "signal_end": 19,
+    "mature_len": 162,
+    "afdb_release": "v6",
+    "cif_sha256": "cbf663641418f73850663174991a0bdf6777614d38654cc0d99a7b4b692b6149",
+    "stored_v31_best_mintm": 0.659186,
+    "stored_v31_recommendation": "HIGH_CONFIDENCE_HSF_AND_TOP_PURE"
+  },
+  {
+    "fixture_id": "A0A7U2ES10",
+    "role": "genuine_unseen_external_genus_cli_e2e_pdb_positive_control",
+    "species": "Parastagonospora nodorum",
+    "genus": "Parastagonospora",
+    "in_32sp_atlas_accession": false,
+    "in_32sp_atlas_genus": false,
+    "signal_end": 16,
+    "mature_len": 208,
+    "afdb_release": "v6",
+    "cif_sha256": "c4ae259e2b1482291c5ba494c9a456ff8525a5060c86623568ef70c41a0a9774",
+    "stored_v31_recommendation": "ABSTAIN_NO_STRUCTURAL_MATCH",
+    "stored_v31_pdb_chain": "6WES_A",
+    "stored_v31_pdb_maxtm": 0.827082
+  }
+]

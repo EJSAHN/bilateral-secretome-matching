@@ -1,0 +1,4 @@
+control,qlen,tlen,qstart,qend,tstart,tend,alnlen,n_match,buggy_norm_len,corrected_norm_len,foldseek_buggy_alntm,recomputed_buggy_alntm,corrected_alntm,foldseek_qtm,recomputed_qtm,foldseek_ttm,recomputed_ttm
+7EAU_A_self49,49,49,1,49,1,49,49,49,48,49,1.021,1.02083,1.0,1.0,1.0,1.0,1.0
+6FUD_B_vs_6G10_C,81,83,1,81,3,83,81,81,80,81,0.983,0.98303,0.97131,0.9713,0.97131,0.9487,0.94869
+5ZNG_C_vs_6FUD_B_gapped,62,81,1,62,13,81,71,60,61,62,0.7797,0.77925,0.76957,0.77,0.76957,0.6205,0.62011

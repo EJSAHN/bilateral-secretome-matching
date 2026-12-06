@@ -1,0 +1,7 @@
+comparison,directed_old,directed_new,directed_pass_to_fail,directed_fail_to_pass,directed_net_delta,undirected_old,undirected_new,undirected_pass_to_fail,undirected_fail_to_pass,undirected_net_delta,cross_phylum_directed_drop,cross_phylum_directed_gain,cross_phylum_undirected_old,cross_phylum_undirected_new,cross_phylum_undirected_drop,cross_phylum_undirected_gain
+Type1_alnTM_V22custom_vs_V23official,62233,62243,3,13,10,31681,31687,1,7,6,1,7,10643,10648,0,5
+Type1_alnTM_LegacyFoldseek_vs_V23official,63013,62243,770,0,-770,32090,31687,403,0,-403,320,0,10816,10648,168,0
+Type1_strict_minTM_LegacyApprox_vs_V23official,40590,36701,3889,0,-3889,20493,18502,1991,0,-1991,1663,0,6168,5318,850,0
+Type2_alnTM_V22custom_vs_V23official,22751,22754,2,5,3,11880,11881,1,2,1,2,2,2691,2691,1,1
+Type2_alnTM_LegacyFoldseek_vs_V23official,23292,22754,542,4,-538,12210,11881,330,1,-329,177,0,2804,2691,113,0
+Type2_strict_minTM_LegacyApprox_vs_V23official,16337,15681,659,3,-656,8388,8018,370,0,-370,200,0,1387,1272,115,0

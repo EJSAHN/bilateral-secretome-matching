@@ -1,0 +1,4 @@
+ecological_group,n_species,species_list,n_folded_ssps,n_seq_orphans_fwd_parity,n_rescued_aln50_fwd,pct_rescued_aln50_fwd,n_rescued_min50_fwd,pct_rescued_min50_fwd,n_rescued_3diaa_fwd,pct_rescued_3diaa_fwd,n_seq_orphans_bidir,pct_rescued_aln50_bidir,pct_rescued_min50_bidir,n_tier_HIGH_HSF_TOP_PURE,n_tier_HIGH_TOP_PURE_HSF_MIXED,n_tier_UNRESOLVED,n_tier_CAUTION,n_tier_ABSTAIN
+Fungi_PlantPathogens_7sp,7,"Bgra,Hirr,Lmac,Msil,Pnod,Ppac,Tlae",981,298,200,67.11,152,51.01,114,38.26,278,66.55,50.0,357,128,212,163,121
+Fungi_Saprotroph_Anid_1sp,1,Anid,167,34,24,70.59,17,50.0,14,41.18,33,72.73,51.52,52,31,41,31,12
+Oomycota_Outgroup_2sp,2,"Hara,Psoj",297,239,78,32.64,42,17.57,41,17.15,230,30.0,15.22,44,14,30,47,162

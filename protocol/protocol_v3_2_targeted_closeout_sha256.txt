@@ -1,0 +1,1 @@
+b6c76d8234658bb8673d71c5ef27a04d0dfa6cd1e1231d35205dcedf83f9dcd6  protocol_v3_2_targeted_closeout.json

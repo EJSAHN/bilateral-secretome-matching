@@ -1,0 +1,11 @@
+struct_sf,basidio_sp,basidio_acc,asco_sp,asco_acc,fident_pct,alnlen,qcov,tcov,alntmscore,qtmscore,ttmscore,rmsd_A,artifact_rel_path
+SF0133,Mror,V2XGE6,Cgra,E3QG85,14.9,255,0.904,0.988,0.8689,0.7658,0.8553,2.373,structures/SF0133_Mror_V2XGE6_vs_Cgra_E3QG85_superposed.pdb
+SF0092,Mror,V2WYN9,Cfru,A0A7J6ITN7,20.3,103,0.778,0.365,0.8672,0.6798,0.325,2.086,structures/SF0092_Mror_V2WYN9_vs_Cfru_A0A7J6ITN7_superposed.pdb
+SF0079,Mror,V2XGG5,Csub,A0A066X3L1,12.6,213,0.766,0.957,0.8059,0.5618,0.7704,2.631,structures/SF0079_Mror_V2XGG5_vs_Csub_A0A066X3L1_superposed.pdb
+SF0084,Mror,V2XC02,Pory,G4MZ13,9.3,171,0.877,0.97,0.7404,0.6579,0.6197,3.196,structures/SF0084_Mror_V2XC02_vs_Pory_G4MZ13_superposed.pdb
+SF0008,Mror,V2Y4D9,Ztri,F9WY72,13.4,223,0.931,0.995,0.7019,0.6563,0.6707,3.625,structures/SF0008_Mror_V2Y4D9_vs_Ztri_F9WY72_superposed.pdb
+SF0014,Mror,V2YVY5,Cgra,E3R086,14.9,234,0.918,0.531,0.8764,0.6035,0.4849,2.593,structures/SF0014_Mror_V2YVY5_vs_Cgra_E3R086_superposed.pdb
+SF0032,Mper,A0A0K2FG26,Sscl,A7ERQ8,12.9,209,0.984,1.0,0.6954,0.5959,0.6916,3.049,structures/SF0032_Mper_A0A0K2FG26_vs_Sscl_A7ERQ8_superposed.pdb
+SF0007,Mror,V2WWH2,Vdah,G3JNG1,18.2,164,0.84,1.0,0.8953,0.7178,0.8899,2.109,structures/SF0007_Mror_V2WWH2_vs_Vdah_G3JNG1_superposed.pdb
+SF0012,Mror,V2XAJ6,Cgra,E3Q1Y3,6.1,130,0.874,0.901,0.6268,0.5549,0.547,3.167,structures/SF0012_Mror_V2XAJ6_vs_Cgra_E3Q1Y3_superposed.pdb
+SF0019,Mror,V2X5R0,Ckah,A0AAD9YQ25,8.2,193,0.91,0.97,0.6043,0.5551,0.5774,4.297,structures/SF0019_Mror_V2X5R0_vs_Ckah_A0AAD9YQ25_superposed.pdb

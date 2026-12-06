@@ -1,0 +1,77 @@
+{
+  "date_built": "2026-12-05",
+  "proteomes": {
+    "Mror": {
+      "proteome_id": "UP000017559",
+      "contrast_id": "GSE226814_Core",
+      "phylum": "Basidiomycota",
+      "tsv_filename": "Mror_UP000017559_whole_proteome.tsv.gz",
+      "tsv_sha256": "54b203acb42a1cdb69603fd7d5511f290a407094d596d72fd5dfee22459370fb",
+      "n_uniprot_entries": 17907,
+      "mapping_method": "same_species_1to1_rbh_ge70id_ge60cov",
+      "n_full_fasta_ge30aa": 17906,
+      "n_mapped_1to1": 13650,
+      "n_expressed_ge1": 11938
+    },
+    "Cgra": {
+      "proteome_id": "UP000008782",
+      "contrast_id": "GSE34632_Core",
+      "phylum": "Ascomycota",
+      "tsv_filename": "Cgra_UP000008782_whole_proteome.tsv.gz",
+      "tsv_sha256": "307d364526a6b84a82530c90355d47120dcf56fecd21b84b6fba039e5f03b8fb",
+      "n_uniprot_entries": 12019,
+      "mapping_method": "verbatim_or_normalized_oln_1to1",
+      "n_full_fasta_ge30aa": 12019,
+      "n_mapped_1to1": 12002,
+      "n_expressed_ge1": 12002
+    },
+    "Chig": {
+      "proteome_id": "UP000092177",
+      "contrast_id": "GSE33683_Core",
+      "phylum": "Ascomycota",
+      "tsv_filename": "Chig_UP000092177_whole_proteome.tsv.gz",
+      "tsv_sha256": "f788ad000472e188234c662ed25a2dd1a7158d570f2ebc036b646dce2c098041",
+      "n_uniprot_entries": 14636,
+      "mapping_method": "same_species_1to1_rbh_ge70id_ge60cov",
+      "n_full_fasta_ge30aa": 14635,
+      "n_mapped_1to1": 10206,
+      "n_expressed_ge1": 9066
+    },
+    "Corb": {
+      "proteome_id": "UP000014480",
+      "contrast_id": "GSE178879_Corb_Core",
+      "phylum": "Ascomycota",
+      "tsv_filename": "Corb_UP000014480_whole_proteome.tsv.gz",
+      "tsv_sha256": "f7489123addf01e004f6573c12ae5a4d27c1f83f77f0654dc2986c0ee64fdbd7",
+      "n_uniprot_entries": 13227,
+      "mapping_method": "verbatim_or_normalized_oln_1to1",
+      "n_full_fasta_ge30aa": 13227,
+      "n_mapped_1to1": 13217,
+      "n_expressed_ge1": 12164
+    },
+    "Fgra": {
+      "proteome_id": "UP000070720",
+      "contrast_id": "GSE213960_Fgra_EarlySwitch",
+      "phylum": "Ascomycota",
+      "tsv_filename": "Fgra_UP000070720_whole_proteome.tsv.gz",
+      "tsv_sha256": "3d63c77b49e8df533ea72261cdc591c491629ff92f521ef750656f55d7c0c395",
+      "n_uniprot_entries": 14147,
+      "mapping_method": "verbatim_or_normalized_oln_1to1",
+      "n_full_fasta_ge30aa": 14142,
+      "n_mapped_1to1": 13952,
+      "n_expressed_ge1": 11339
+    },
+    "Umay": {
+      "proteome_id": "UP000000561",
+      "contrast_id": "GSE103876_Aux_Biotroph",
+      "phylum": "Basidiomycota",
+      "tsv_filename": "Umay_UP000000561_whole_proteome.tsv.gz",
+      "tsv_sha256": "98ccf3c09df307232b1090e1c4a0d788b95c12aac56b12eeda919bf868fcdb67",
+      "n_uniprot_entries": 6805,
+      "mapping_method": "verbatim_or_normalized_oln_1to1",
+      "n_full_fasta_ge30aa": 6802,
+      "n_mapped_1to1": 6754,
+      "n_expressed_ge1": 6670
+    }
+  }
+}

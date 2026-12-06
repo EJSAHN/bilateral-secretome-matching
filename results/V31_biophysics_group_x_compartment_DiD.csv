@@ -1,0 +1,3 @@
+comparison_mode,n_dark_pairs,n_dark_clusters,n_ann_pairs,n_ann_clusters,max_abs_smd_post_match,dark_delta_id_pct,ann_delta_id_pct,DiD_delta_id_dark_minus_ann_pct,DiD_delta_id_ci95_pct,DiD_id_ci_includes_zero,dark_delta_rmsd_A,ann_delta_rmsd_A,DiD_delta_rmsd_dark_minus_ann_A,DiD_delta_rmsd_ci95_A,DiD_rmsd_ci_includes_zero
+Unmatched_All_Dark_vs_Annotated_Pairs,1162,17,1609,33,,6.03,4.96,1.07,"[-4.80, +3.00]",True,1.174,1.165,0.009,"[-0.409, +0.476]",True
+CovariateMatched_1to1_Len_Cys_pLDDT_minTM,471,12,471,28,0.3182,5.19,8.03,-2.84,"[-9.64, +0.77]",True,1.135,1.187,-0.052,"[-0.728, +0.668]",True

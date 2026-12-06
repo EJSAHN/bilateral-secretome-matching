@@ -1,0 +1,17 @@
+method,calibration_rule,target_alpha,policy_scope,n_cal_internal,n_cal_no_hit_excluded,calibrated_threshold,cal_covered,cal_errors,ext_n_universe,ext_n_with_any_top1,ext_covered,ext_coverage_pct,ext_errors,ext_realized_marginal_risk_pct,ext_realized_selective_risk_pct,meets_marginal_budget,meets_selective_budget,evaluation_status
+R1_alnTM,Empirical_Marginal_Loss_Calibration,0.005,annotated_reference_top1_policy,846,152,0.74,688,3,668,568,508,76.05,3,0.4491,0.5906,True,False,post_audit_empirical_non_exchangeable_taxonomic_shift
+R1_alnTM,Exploratory_Pointwise_CP95_Scan,0.005,annotated_reference_top1_policy,846,152,,0,0,668,568,0,0.0,0,,,False,False,post_audit_empirical_non_exchangeable_taxonomic_shift
+R1_alnTM,Empirical_Marginal_Loss_Calibration,0.01,annotated_reference_top1_policy,846,152,0.69,744,7,668,568,525,78.59,3,0.4491,0.5714,True,True,post_audit_empirical_non_exchangeable_taxonomic_shift
+R1_alnTM,Exploratory_Pointwise_CP95_Scan,0.01,annotated_reference_top1_policy,846,152,,0,0,668,568,0,0.0,0,,,False,False,post_audit_empirical_non_exchangeable_taxonomic_shift
+R1_alnTM,Empirical_Marginal_Loss_Calibration,0.02,annotated_reference_top1_policy,846,152,0.615,818,15,668,568,555,83.08,4,0.5988,0.7207,True,True,post_audit_empirical_non_exchangeable_taxonomic_shift
+R1_alnTM,Exploratory_Pointwise_CP95_Scan,0.02,annotated_reference_top1_policy,846,152,0.69,744,7,668,568,525,78.59,3,0.4491,0.5714,True,True,post_audit_empirical_non_exchangeable_taxonomic_shift
+R1_alnTM,Empirical_Marginal_Loss_Calibration,0.05,annotated_reference_top1_policy,846,152,0.35,846,23,668,568,568,85.03,6,0.8982,1.0563,True,True,post_audit_empirical_non_exchangeable_taxonomic_shift
+R1_alnTM,Exploratory_Pointwise_CP95_Scan,0.05,annotated_reference_top1_policy,846,152,0.35,846,23,668,568,568,85.03,6,0.8982,1.0563,True,True,post_audit_empirical_non_exchangeable_taxonomic_shift
+R2_minTM,Empirical_Marginal_Loss_Calibration,0.005,annotated_reference_top1_policy,846,152,0.605,542,3,668,568,453,67.81,0,0.0,0.0,True,True,post_audit_empirical_non_exchangeable_taxonomic_shift
+R2_minTM,Exploratory_Pointwise_CP95_Scan,0.005,annotated_reference_top1_policy,846,152,,0,0,668,568,0,0.0,0,,,False,False,post_audit_empirical_non_exchangeable_taxonomic_shift
+R2_minTM,Empirical_Marginal_Loss_Calibration,0.01,annotated_reference_top1_policy,846,152,0.52,721,7,668,568,509,76.2,0,0.0,0.0,True,True,post_audit_empirical_non_exchangeable_taxonomic_shift
+R2_minTM,Exploratory_Pointwise_CP95_Scan,0.01,annotated_reference_top1_policy,846,152,,0,0,668,568,0,0.0,0,,,False,False,post_audit_empirical_non_exchangeable_taxonomic_shift
+R2_minTM,Empirical_Marginal_Loss_Calibration,0.02,annotated_reference_top1_policy,846,152,0.415,813,15,668,568,551,82.49,3,0.4491,0.5445,True,True,post_audit_empirical_non_exchangeable_taxonomic_shift
+R2_minTM,Exploratory_Pointwise_CP95_Scan,0.02,annotated_reference_top1_policy,846,152,0.515,726,8,668,568,512,76.65,0,0.0,0.0,True,True,post_audit_empirical_non_exchangeable_taxonomic_shift
+R2_minTM,Empirical_Marginal_Loss_Calibration,0.05,annotated_reference_top1_policy,846,152,0.35,841,22,668,568,565,84.58,4,0.5988,0.708,True,True,post_audit_empirical_non_exchangeable_taxonomic_shift
+R2_minTM,Exploratory_Pointwise_CP95_Scan,0.05,annotated_reference_top1_policy,846,152,0.35,841,22,668,568,565,84.58,4,0.5988,0.708,True,True,post_audit_empirical_non_exchangeable_taxonomic_shift

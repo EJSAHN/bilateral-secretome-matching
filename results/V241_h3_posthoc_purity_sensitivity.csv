@@ -1,0 +1,5 @@
+subset_id,post_hoc_exploratory,filter_specification,seed,n_sf,rho,ci_lo,ci_hi,ci_includes_zero,p_perm_one_sided_strat,n_perm_B,perm_tail,fisher_or,fisher_p_two_sided
+Main_Core_All_47,False,All 47 shared core operational structural communities (V2.3 primary H3 reference),20261203,47,0.0519,-0.2759,0.3889,True,0.57814,10000,one_sided_positive_concordance,1.333,0.7438
+PostHoc_Excl_Known_MixedTop_32,True,Exclude 15 core communities with >=2 unique CATH topologies among direct pLDDT>=70 members (retains unannotated/single-annotated & topology-pure),20261304,32,0.2599,-0.1418,0.6304,True,0.06229,10000,one_sided_positive_concordance,2.857,0.24
+PostHoc_TopologyPure_Ge2Ann_23,True,Restrict to core communities with >=2 one-unique-HSF direct annotations and exactly 1 unique CATH topology,20261305,23,0.1927,-0.2591,0.5994,True,0.18308,10000,one_sided_positive_concordance,2.4,0.6214
+PostHoc_HSFPure_Ge2Ann_22,True,Restrict to core communities with >=2 one-unique-HSF direct annotations and exactly 1 unique CATH HSF,20261306,22,0.1982,-0.2507,0.6037,True,0.16988,10000,one_sided_positive_concordance,2.2,0.6244

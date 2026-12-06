@@ -1,0 +1,5 @@
+baseline_name,tool,sensitivity_s,evalue,min_cov,cov_mode,max_seqs_pw,max_seqs_prof3,direction,status
+Internal_32sp_Sequence_Union_Symmetric,MMseqs2 easy-search (pairwise union 3-iter profile),7.5,0.001,0.5,0,500,1000,all-vs-all symmetric (A->B or B->A),Development atlas frozen baseline
+External_V30_Legacy_UnconstrainedCov,MMseqs2 easy-search (pairwise union 3-iter profile),7.5,0.001,0.0,default (unconstrained),200,200,query -> atlas (forward only),Superseded V3.0 (audit finding R31-3: omitted -c 0.50 --cov-mode 0)
+External_V31_Parity_Forward (Primary),MMseqs2 easy-search (pairwise union 3-iter profile),7.5,0.001,0.5,0,1000,1000,query -> atlas (forward; standalone CLI mode),V3.1 primary external Sequence-Union parity baseline
+External_V31_Parity_Bidirectional_Sym (Sensitivity),MMseqs2 easy-search (pairwise union 3-iter profile),7.5,0.001,0.5,0,1000,1000,bidirectional symmetric (query->atlas OR atlas->query),V3.1 directional symmetry sensitivity matching internal all-vs-all

@@ -1,0 +1,9 @@
+sp_a,sp_b,taxonomic_scale,n_exp_folded_ssp_a,n_exp_folded_ssp_b,n_ssp_rbh_pairs,n_rbh_absent_folded_ssps_both_sides,n_with_partner_R1_alnTM50,pct_rbh_absent_with_partner_R1_alnTM50,n_with_partner_R2_minTM50,pct_rbh_absent_with_partner_R2_minTM50,n_no_any_rbh_folded_ssps,pct_no_any_rbh_with_partner_R1_alnTM50,pct_no_any_rbh_with_partner_R2_minTM50
+Mror,Cgra,Cross_Phylum_CoreHemibiotroph,419,393,61,705,469,66.52,369,52.34,675,66.52,52.44
+Mror,Chig,Cross_Phylum_CoreHemibiotroph,419,306,44,644,422,65.53,318,49.38,617,65.8,49.76
+Mror,Corb,Cross_Phylum_CoreHemibiotroph,419,270,34,631,395,62.6,290,45.96,581,61.96,44.75
+Mror,Fgra,Cross_Phylum_ExpandedOrder,419,301,48,629,431,68.52,335,53.26,603,68.82,53.23
+Umay,Cgra,Cross_Phylum_AuxBiotroph,148,393,21,504,221,43.85,144,28.57,489,43.56,27.81
+Umay,Chig,Cross_Phylum_AuxBiotroph,148,306,17,423,168,39.72,106,25.06,409,39.85,24.69
+Umay,Corb,Cross_Phylum_AuxBiotroph,148,270,13,396,157,39.65,98,24.75,381,39.9,24.41
+Umay,Fgra,Cross_Phylum_AuxBiotroph,148,301,18,417,153,36.69,100,23.98,404,36.63,23.51

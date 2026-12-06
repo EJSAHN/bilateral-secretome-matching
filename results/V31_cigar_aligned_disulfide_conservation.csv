@@ -1,0 +1,4 @@
+stratum,n_pairs_total,n_pairs_with_ge1_bond,n_pairs_diff_bond_count_pct,n_directed_bonds_eval,n_aligned_bonds,pct_conserved_exact_of_aligned,pct_conserved_exact_or_shift1_of_aligned,pct_half_lost_of_aligned,pct_both_lost_noncys_of_aligned,pct_unaligned_indel_of_all,n_families_with_aligned_bonds,family_median_aligned_conservation_pct,proxy_cal_100pdbs_sens,proxy_cal_100pdbs_spec,proxy_cal_100pdbs_prec,proxy_cal_100pdbs_f1
+All_CrossPhylum_SUSS_4572,4572,3571,63.04,11876,7879,29.38,32.68,4.82,62.5,33.66,40,24.59,1.0,0.9564,0.7716,0.8711
+Dark_Matter_Pairs,1162,891,62.39,3219,2422,28.03,31.75,6.56,61.68,24.76,15,13.58,1.0,0.9564,0.7716,0.8711
+Annotated_Pairs,3410,2680,63.26,8657,5457,29.98,33.1,4.05,62.86,36.96,39,20.0,1.0,0.9564,0.7716,0.8711

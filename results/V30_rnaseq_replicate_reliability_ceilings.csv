@@ -1,0 +1,12 @@
+contrast_id,species,phylum,genus,order,tier,k_early,k_late,n_disjoint_pairs,n_genes_exp_plddt70,gene_r1,gene_rkk_ceiling,R1_n_comms,R1_comm_r1,R1_comm_rkk_ceiling,R2_n_comms,R2_comm_r1,R2_comm_rkk_ceiling
+GSE226813_Core,Mper,Basidiomycota,Moniliophthora,Agaricales,Core_Hemibiotroph,4,4,72,317,0.7083,0.9066,68,0.7286,0.9148,104,0.7037,0.9048
+GSE226814_Core,Mror,Basidiomycota,Moniliophthora,Agaricales,Core_Hemibiotroph,3,3,18,415,0.631,0.8369,69,0.6622,0.8547,109,0.6765,0.8625
+GSE226814_Field_Aux,Mror,Basidiomycota,Moniliophthora,Agaricales,Auxiliary_Field_Confounded,3,3,18,411,0.2936,0.5549,70,0.33,0.5964,111,0.3929,0.66
+GSE34632_Core,Cgra,Ascomycota,Colletotrichum,Glomerellales,Core_Hemibiotroph,3,3,18,393,0.7456,0.8979,99,0.732,0.8912,149,0.7283,0.8894
+GSE33683_Core,Chig,Ascomycota,Colletotrichum,Glomerellales,Core_Hemibiotroph,3,3,18,297,0.9155,0.9702,89,0.8855,0.9587,130,0.8956,0.9626
+GSE103876_Aux_Biotroph,Umay,Basidiomycota,Ustilago,Ustilaginales,Auxiliary_Biotroph_EarlyLate,3,3,18,148,0.9145,0.9698,50,0.8103,0.9276,71,0.8775,0.9555
+GSE70094_Ci_Aux_RootMinusP,Cinc,Ascomycota,Colletotrichum,Glomerellales,Auxiliary_Root_EarlyLate,3,3,18,246,0.559,0.7918,65,0.4959,0.7469,99,0.4357,0.6985
+GSE70094_Ct_Aux_MinusP,Ctof,Ascomycota,Colletotrichum,Glomerellales,Auxiliary_Endophyte_MinusP,3,3,18,359,0.3816,0.6493,79,0.2866,0.5465,123,0.3068,0.5704
+GSE70094_Ct_Aux_PlusP,Ctof,Ascomycota,Colletotrichum,Glomerellales,Auxiliary_Endophyte_PlusP,3,3,18,332,0.4167,0.6818,76,0.3124,0.5768,121,0.3712,0.6392
+GSE178879_Corb_Core,Corb,Ascomycota,Colletotrichum,Glomerellales,Core_Hemibiotroph_Expanded,3,3,18,270,0.8411,0.9407,78,0.8686,0.952,115,0.8333,0.9375
+GSE213960_Fgra_EarlySwitch,Fgra,Ascomycota,Fusarium,Hypocreales,Expanded_Order_EarlySwitch,3,3,18,301,0.952,0.9835,75,0.9394,0.979,112,0.9478,0.982

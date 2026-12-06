@@ -1,0 +1,53 @@
+{
+  "protocol_version": "3.0_transferability_and_mechanistic_upgrade",
+  "n_direct_nodes": 2520,
+  "edge_anatomy_counts": {
+    "n_same_hsf_core_r1": 8111,
+    "n_same_top_diff_hsf_r1": 842,
+    "n_cross_top_bridge_r1": 369,
+    "cross_top_survival_r2_pct": 36.86,
+    "cross_top_survival_r3_pct": 36.59,
+    "cross_top_survival_r4_pct": 5.42,
+    "same_hsf_survival_r2_pct": 78.35,
+    "same_hsf_survival_r3_pct": 77.99,
+    "same_hsf_survival_r4_pct": 74.05
+  },
+  "edge_anatomy_features": {
+    "alntm": {
+      "same_hsf_core_median": 0.8023,
+      "same_top_diff_hsf_median": 0.6044,
+      "cross_top_bridge_median": 0.6055,
+      "mwu_p_cross_vs_core": 2.1596280414715493e-179
+    },
+    "mintm": {
+      "same_hsf_core_median": 0.6117,
+      "same_top_diff_hsf_median": 0.463,
+      "cross_top_bridge_median": 0.4232,
+      "mwu_p_cross_vs_core": 7.087961184636919e-99
+    },
+    "alntm_minus_mintm": {
+      "same_hsf_core_median": 0.1639,
+      "same_top_diff_hsf_median": 0.1276,
+      "cross_top_bridge_median": 0.1436,
+      "mwu_p_cross_vs_core": 1.2346141719939463e-07
+    },
+    "len_ratio": {
+      "same_hsf_core_median": 0.8469,
+      "same_top_diff_hsf_median": 0.8434,
+      "cross_top_bridge_median": 0.7696,
+      "mwu_p_cross_vs_core": 4.0282257955060645e-07
+    },
+    "cov_asym": {
+      "same_hsf_core_median": 0.094,
+      "same_top_diff_hsf_median": 0.0945,
+      "cross_top_bridge_median": 0.12,
+      "mwu_p_cross_vs_core": 0.00024500550740607296
+    },
+    "jaccard_r1": {
+      "same_hsf_core_median": 0.8529,
+      "same_top_diff_hsf_median": 0.4197,
+      "cross_top_bridge_median": 0.5833,
+      "mwu_p_cross_vs_core": 2.4097303949050078e-99
+    }
+  }
+}

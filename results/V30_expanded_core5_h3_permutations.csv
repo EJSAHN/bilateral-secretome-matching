@@ -1,0 +1,5 @@
+n_shared,rho,ci_lo,ci_hi,sign_agree_pct,n_both_pos,n_pos_neg,n_neg_pos,n_both_neg,expected_both_neg_indep,expected_both_pos_indep,fisher_or,fisher_p_two_sided,p_perm_within_ds_strat,n_perm_B,perm_tail,comparison
+47,0.0678,-0.2627,0.4009,65.96,7,5,11,24,21.6,4.6,3.055,0.1675,0.48545,10000,one_sided_positive_concordance,Expanded_Core5_Hemibiotroph_R1_alnTM
+55,-0.1351,-0.3999,0.1668,61.82,5,2,19,29,27.05,3.05,3.816,0.2197,0.82742,10000,one_sided_positive_concordance,Expanded_Core5_Hemibiotroph_R2_minTM
+48,-0.1413,-0.4307,0.1597,41.67,8,4,24,12,12.0,8.0,1.0,1.0,0.76202,10000,one_sided_positive_concordance,Expanded_Core5_plus_Fgra_R1_alnTM
+57,-0.2548,-0.4861,0.0041,40.35,5,2,32,18,17.54,4.54,1.406,1.0,0.9636,10000,one_sided_positive_concordance,Expanded_Core5_plus_Fgra_R2_minTM

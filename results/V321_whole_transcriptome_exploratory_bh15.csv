@@ -1,0 +1,16 @@
+sp_a,sp_b,taxonomic_scale,n_ssp_mature,rho_nosptm_all,rho_ssp_mature,rho_nosptm_matched,p_diff_all_vs_ssp_boot,q_bh15_all_vs_ssp,p_diff_matched_vs_ssp_boot,q_bh15_matched_vs_ssp
+Cgra,Chig,Within_Genus_Colletotrichum,282,0.0776,0.4544,0.1131,0.001,0.005,0.001,0.005
+Cgra,Corb,Within_Genus_Colletotrichum,197,0.5231,0.4812,0.538,0.427786,0.583345,0.491754,0.737631
+Chig,Corb,Within_Genus_Colletotrichum,172,-0.0333,0.6105,0.1981,0.001,0.005,0.001,0.005
+Cgra,Fgra,Diff_Order_Ascomycota,159,0.2412,-0.0883,0.4177,0.001,0.005,0.001,0.005
+Chig,Fgra,Diff_Order_Ascomycota,124,-0.2131,-0.0524,-0.3146,0.09995,0.249875,0.054973,0.164919
+Corb,Fgra,Diff_Order_Ascomycota,87,0.3478,0.1169,0.345,0.030985,0.116194,0.11994,0.230511
+Mror,Umay,Basidiomycota_Diff_Class,24,0.1638,0.1722,0.16,0.997501,0.997501,0.974513,0.974513
+Mror,Cgra,Cross_Phylum_CoreHemibiotroph,61,0.2,0.012,0.3995,0.174913,0.291522,0.027986,0.104948
+Mror,Chig,Cross_Phylum_CoreHemibiotroph,44,-0.1144,0.0712,0.134,0.22089,0.331335,0.73963,0.924538
+Mror,Corb,Cross_Phylum_CoreHemibiotroph,34,0.2913,0.0766,0.4726,0.174913,0.291522,0.109945,0.230511
+Mror,Fgra,Cross_Phylum_ExpandedOrder,48,0.2004,-0.0382,0.1788,0.116942,0.25059,0.311844,0.51974
+Umay,Cgra,Cross_Phylum_AuxBiotroph,21,0.3256,-0.2013,0.3675,0.063968,0.191904,0.122939,0.230511
+Umay,Chig,Cross_Phylum_AuxBiotroph,17,-0.0257,0.0735,0.125,0.788606,0.9713,0.853573,0.974513
+Umay,Corb,Cross_Phylum_AuxBiotroph,13,0.3835,0.3462,0.3077,0.871564,0.9713,0.96052,0.974513
+Umay,Fgra,Cross_Phylum_AuxBiotroph,18,0.3656,0.3437,0.2178,0.906547,0.9713,0.728636,0.924538

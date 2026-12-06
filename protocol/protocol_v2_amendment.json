@@ -1,0 +1,19 @@
+{
+  "amendment_id": "P23-2026-V2-POST-AUDIT-CORRECTION",
+  "parent_protocol_id": "P23-2026-V1-PRE-ANALYSIS",
+  "parent_protocol_sha256": "82ac3b29b8ac48e130949119895c52ec7d45afd71e3be92eba8aabe384ff922e",
+  "created_utc": "2026-12-04T15:00:00Z",
+  "status": "Post-independent-audit methodological correction (explicitly logged; not pre-registered)",
+  "seed": 20261203,
+  "decision_rules_before_reanalysis": "Accept and report whatever results survive after correcting input identities, 1:1 mapping, valid conjunction testing, marginal-aware sign testing, within-species paralog accounting, and profile-sequence baselines\u2014including null results without reframing.",
+  "corrections": [
+    "R1: Replace memory-curated PDB list with live RCSB Data API verified entity/chain/organism/assembly/DOI ledger; separate effector-only reference chains from effector-receptor co-crystal complexes; drop misidentified PDBs (6Q48 human CDK2, 7Q1X bacterial AAC(3)-III, 5A6P receptor-only).",
+    "R2: Remove C. fructicola GSE103878 (CIH cellophane hyphae vs IL infected apple leaf) from primary hemibiotrophic BSI pool; separate core hemibiotrophic contrasts (Mper GSE226813, Mror GSE226814 controlled, Cgra GSE34632, Chig GSE33683) from auxiliary contrasts (Mror field cultivar-confounded, Umay biotroph early vs late, Cinc/Ctof phosphate-matched root early vs late, Cfru CIH vs IL); explicitly document all GEO cohort deviations including Z. tritici UP000008062 vs UP000215127, C. orbiculare, and C. gloeosporioides.",
+    "R3: Replace one-way target-dedup mapping with strict bidirectional reciprocal best-hit (RBH) mapping keyed uniquely on (dataset, source_gene_id), separating source_gene_id from structural_template_accession and testing Mper direct-only, strict 1:1 RBH, and Mror-only sensitivities.",
+    "R4_R5_R6_R7: Remove unsubstantiated '500-Mya cliff', 'asymmetric 42 vs 5 convergence', and pooled-species 'paralog subfunctionalization' claims; add common-SF matched comparisons with bootstrap 95% CIs, marginal-preserving Fisher/permutation tests, valid Intersection-Union Test (IUT) conjunction P_IUT = max(P_B, P_A) with BH-FDR, species-balanced SF aggregation, and strict within-species copy-size-matched expression heterogeneity tests on raw BSI.",
+    "R8_R9_R10: Run true Foldseek global TM-align (--alignment-type 1) alongside local 3Di+AA (--alignment-type 2), report min(qTM,tTM) sensitivity, add 3-iteration MMseqs2 profile baseline, separate direct-only (n=2,520) vs propagated H1 results, keep biophysical metrics strictly on direct models, and perform stratified direct-model validation outside Moniliophthora (Colletotrichum & other genera).",
+    "R11: Exclude incomplete M. perniciosa (n=109 curated entries) from quantitative H2 copy-density census (n=31 complete reference proteomes) and add genus-collapsed phylogenetic sensitivity.",
+    "R12: Downgrade SF0133 to an exploratory ADC-like secreted candidate (no NXD1 mimicry or ABA inhibition claim; cite Neuman et al. 2014 accurately).",
+    "R13: Demote exploratory rigid-body 3D FFT docking out of main text; fix host target naming (HMA/HIPP-domain proteins, not unverified NLR-IDs), exclude C. tofieldiae endophyte proteins from pathogen panels, and verify co-crystal chains via RCSB API."
+  ]
+}

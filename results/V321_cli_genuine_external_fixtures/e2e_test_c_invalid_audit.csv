@@ -1,0 +1,4 @@
+query_id,status,error_code,detail
+BAD_LEN,INVALID_INPUT,LENGTH_MISMATCH,BAD_LEN.pdb: FASTA length (227) != structure C-alpha count (237).
+BAD_N1J564,INVALID_INPUT,RESIDUE_SEQUENCE_MISMATCH,BAD_N1J564.cif: equal length (162 aa) but 146 residue mismatch(es); first at pos 1 (FASTA 'L' vs structure 'S').
+BAD_PREC_MAT,INVALID_INPUT,PRECURSOR_STRUCTURE_MATURE_FASTA_MISMATCH,BAD_PREC_MAT.cif: structure has 338 C-alpha residues while FASTA has 319 matching the exact mature suffix (N-terminal offset 19); trim signal-peptide coordinates before querying.

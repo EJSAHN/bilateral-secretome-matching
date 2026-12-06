@@ -1,0 +1,94 @@
+[
+  {
+    "figure": "v31_fig1_external_rescue_and_tiers",
+    "width_in": 6.0,
+    "height_in": 5.63,
+    "width_le_650": true,
+    "min_base_font_pt": 6.0,
+    "min_all_glyph_pt": 4.2,
+    "clipped_spans": 0,
+    "n_horizontal_overlaps": 0,
+    "sample_overlaps": []
+  },
+  {
+    "figure": "v31_fig2_pareto_bridge_chimerism",
+    "width_in": 5.29,
+    "height_in": 4.66,
+    "width_le_650": true,
+    "min_base_font_pt": 6.0,
+    "min_all_glyph_pt": 6.0,
+    "clipped_spans": 0,
+    "n_horizontal_overlaps": 0,
+    "sample_overlaps": []
+  },
+  {
+    "figure": "v31_fig3_specificity_crc_and_ablation",
+    "width_in": 5.35,
+    "height_in": 4.64,
+    "width_le_650": true,
+    "min_base_font_pt": 6.0,
+    "min_all_glyph_pt": 6.0,
+    "clipped_spans": 0,
+    "n_horizontal_overlaps": 0,
+    "sample_overlaps": []
+  },
+  {
+    "figure": "v31_fig4_expression_positive_control_and_decay",
+    "width_in": 5.85,
+    "height_in": 5.13,
+    "width_le_650": true,
+    "min_base_font_pt": 6.0,
+    "min_all_glyph_pt": 4.2,
+    "clipped_spans": 0,
+    "n_horizontal_overlaps": 0,
+    "sample_overlaps": []
+  },
+  {
+    "figure": "v31_fig5_core_surface_mechanistic_baseline",
+    "width_in": 5.38,
+    "height_in": 4.56,
+    "width_le_650": true,
+    "min_base_font_pt": 6.0,
+    "min_all_glyph_pt": 4.2,
+    "clipped_spans": 0,
+    "n_horizontal_overlaps": 0,
+    "sample_overlaps": []
+  },
+  {
+    "figure": "v31_fig6_archetypes_and_atlas_resource",
+    "width_in": 5.5,
+    "height_in": 4.77,
+    "width_le_650": true,
+    "min_base_font_pt": 6.0,
+    "min_all_glyph_pt": 6.0,
+    "clipped_spans": 0,
+    "n_horizontal_overlaps": 11,
+    "sample_overlaps": [
+      [
+        ".",
+        "gra",
+        0.61
+      ],
+      [
+        ".",
+        "gra",
+        0.61
+      ],
+      [
+        "gra",
+        "A",
+        0.37
+      ],
+      [
+        ".",
+        "ost",
+        0.61
+      ],
+      [
+        ".",
+        "cin",
+        0.61
+      ]
+    ]
+  }
+]

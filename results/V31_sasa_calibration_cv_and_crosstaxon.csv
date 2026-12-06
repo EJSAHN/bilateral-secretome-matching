@@ -1,0 +1,7 @@
+validation_type,n_proteins_test,n_residues_test,train_selected_threshold,test_auroc,test_accuracy,test_sensitivity,test_specificity,test_auroc_res_plddt70_only
+5Fold_ProteinGrouped_CV_Fold1,20,3334,21.0,0.9518,0.8701,0.8556,0.88,0.9405
+5Fold_ProteinGrouped_CV_Fold2,20,3626,19.0,0.944,0.8489,0.9118,0.8016,0.9356
+5Fold_ProteinGrouped_CV_Fold3,20,3387,20.0,0.9468,0.8639,0.8834,0.8504,0.9378
+5Fold_ProteinGrouped_CV_Fold4,20,3276,20.0,0.953,0.8721,0.8957,0.8567,0.9441
+5Fold_ProteinGrouped_CV_Fold5,20,3214,20.0,0.9493,0.8653,0.8952,0.8448,0.9402
+CrossTaxon_13_Experimental_Effector_PDBs_thr20,13,1594,20.0,0.9326,0.8588,0.8634,0.8556,

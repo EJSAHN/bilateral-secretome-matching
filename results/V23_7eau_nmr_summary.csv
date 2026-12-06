@@ -1,0 +1,4 @@
+query,short,struct_sf_tm1,n_models_tested,n_foldseek_search_detected,n_official_maxtm_pass50,n_official_mintm_pass50,min_official_maxtm,max_official_maxtm,min_official_mintm,max_official_mintm
+A0A384J539,Bcin,SF0018,10,6,10,9,0.5544,0.57067,0.49868,0.51277
+A0A9P5EVQ9,Csia,SINGLE_A0A9P5EVQ9,10,5,8,0,0.47866,0.5572,0.36202,0.3966
+A0AAE0DBQ7,Ckah,SINGLE_A0AAE0DBQ7,10,10,10,10,0.64276,0.69035,0.59378,0.63223

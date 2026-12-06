@@ -1,0 +1,15 @@
+lmac_contrast,atlas_contrast,atlas_species,atlas_phylum,taxonomic_scale,R1_n_shared,R1_rho,R1_p_2sided,R2_n_shared,R2_rho,R2_p_2sided
+Lmac_Symptomless_vs_Necrotic_Stem,GSE226813_Core,Mper,Basidiomycota,4b_UnseenGenus_CrossPhylum,35,-0.3994,0.0174,35,-0.4445,0.0075
+Lmac_Symptomless_vs_Necrotic_Stem,GSE226814_Core,Mror,Basidiomycota,4b_UnseenGenus_CrossPhylum,37,-0.234,0.1633,35,-0.4367,0.0087
+Lmac_Symptomless_vs_Necrotic_Stem,GSE103876_Aux_Biotroph,Umay,Basidiomycota,4b_UnseenGenus_CrossPhylum,28,-0.2343,0.2302,29,-0.1108,0.5671
+Lmac_Symptomless_vs_Necrotic_Stem,GSE34632_Core,Cgra,Ascomycota,3c_UnseenGenus_DiffClass_SamePhylum,50,0.3012,0.0335,63,0.1684,0.187
+Lmac_Symptomless_vs_Necrotic_Stem,GSE33683_Core,Chig,Ascomycota,3c_UnseenGenus_DiffClass_SamePhylum,49,0.2797,0.0516,59,0.3163,0.0147
+Lmac_Symptomless_vs_Necrotic_Stem,GSE178879_Corb_Core,Corb,Ascomycota,3c_UnseenGenus_DiffClass_SamePhylum,42,-0.1067,0.5012,50,0.0192,0.8949
+Lmac_Symptomless_vs_Necrotic_Stem,GSE213960_Fgra_EarlySwitch,Fgra,Ascomycota,3c_UnseenGenus_DiffClass_SamePhylum,44,0.0397,0.7978,49,0.2864,0.046
+Lmac_Replicated_Cotyledon_vs_Stem,GSE226813_Core,Mper,Basidiomycota,4b_UnseenGenus_CrossPhylum,35,0.0902,0.6064,36,0.2986,0.0769
+Lmac_Replicated_Cotyledon_vs_Stem,GSE226814_Core,Mror,Basidiomycota,4b_UnseenGenus_CrossPhylum,37,0.0398,0.8149,36,0.3346,0.0461
+Lmac_Replicated_Cotyledon_vs_Stem,GSE103876_Aux_Biotroph,Umay,Basidiomycota,4b_UnseenGenus_CrossPhylum,28,-0.0126,0.9493,29,-0.4966,0.0061
+Lmac_Replicated_Cotyledon_vs_Stem,GSE34632_Core,Cgra,Ascomycota,3c_UnseenGenus_DiffClass_SamePhylum,50,0.1264,0.3816,64,0.0326,0.7982
+Lmac_Replicated_Cotyledon_vs_Stem,GSE33683_Core,Chig,Ascomycota,3c_UnseenGenus_DiffClass_SamePhylum,49,-0.0243,0.8684,59,-0.1478,0.2639
+Lmac_Replicated_Cotyledon_vs_Stem,GSE178879_Corb_Core,Corb,Ascomycota,3c_UnseenGenus_DiffClass_SamePhylum,42,0.0109,0.9452,50,0.0437,0.7629
+Lmac_Replicated_Cotyledon_vs_Stem,GSE213960_Fgra_EarlySwitch,Fgra,Ascomycota,3c_UnseenGenus_DiffClass_SamePhylum,44,-0.4891,0.0008,50,-0.5013,0.0002

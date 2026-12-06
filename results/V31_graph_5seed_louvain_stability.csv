@@ -1,0 +1,17 @@
+graph_id,primary_seed,audit_seed,ari_vs_primary
+R1_alnTM_Louvain_res1,20261203,0,1.0
+R1_alnTM_Louvain_res1,20261203,1,0.992755
+R1_alnTM_Louvain_res1,20261203,2,1.0
+R1_alnTM_Louvain_res1,20261203,3,1.0
+R2_minTM_Louvain_res1,20261203,0,1.0
+R2_minTM_Louvain_res1,20261203,1,0.984162
+R2_minTM_Louvain_res1,20261203,2,0.984162
+R2_minTM_Louvain_res1,20261203,3,0.984162
+R3_minTM_BridgePruned_res1,20261203,0,0.991215
+R3_minTM_BridgePruned_res1,20261203,1,1.0
+R3_minTM_BridgePruned_res1,20261203,2,1.0
+R3_minTM_BridgePruned_res1,20261203,3,0.991215
+R4_3DiAA_Local_Louvain_res1,20261203,0,0.918971
+R4_3DiAA_Local_Louvain_res1,20261203,1,0.925753
+R4_3DiAA_Local_Louvain_res1,20261203,2,0.918971
+R4_3DiAA_Local_Louvain_res1,20261203,3,1.0

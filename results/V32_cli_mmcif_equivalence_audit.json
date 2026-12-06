@@ -1,0 +1,25 @@
+{
+  "fixtures": [
+    {
+      "name": "A0A010Q8L1_AFDB_official",
+      "pdb_file": "A0A010Q8L1_fixture.pdb",
+      "cif_file": "A0A010Q8L1_fixture.cif",
+      "n_ca": 338,
+      "seq_exact_match": true,
+      "max_abs_coord_diff_A": 0.0
+    },
+    {
+      "name": "A0A0K2FG16_mature",
+      "pdb_file": "A0A0K2FG16_mature.pdb",
+      "cif_file": "A0A0K2FG16_mature.cif",
+      "n_ca": 237,
+      "seq_exact_match": true,
+      "max_abs_coord_diff_A": 0.0
+    }
+  ],
+  "error_guards": {
+    "empty_cif_raises_ValueError": true,
+    "unsupported_ext_raises_ValueError": true,
+    "missing_atlas_ref_raises_FileNotFoundError": true
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "protocol_version": "3.0_transferability_and_mechanistic_upgrade",
+  "offline_reproducible_from_ca_archive": true,
+  "full_atom_sasa_calibration": {
+    "n_local_full_atom_pdbs": 100,
+    "n_mature_residues": 16837,
+    "true_buried_frac_rsa_lt_020": 0.409,
+    "spearman_r_rsa_vs_ca_burial_index": -0.8892,
+    "auroc_cn10": 0.9179,
+    "auroc_hse_up12": 0.9421,
+    "auroc_composite_hse_plus_half_cn10": 0.9489,
+    "optimal_threshold_youden": 20.0,
+    "accuracy_at_threshold": 0.8673,
+    "sensitivity_buried": 0.892,
+    "specificity_surface": 0.8502
+  },
+  "n_structures_analyzed": 2520,
+  "remodeling_summaries": [
+    {
+      "tier": "CrossPhylum_SUSS_minTM50",
+      "n_pairs_analyzed": 4572,
+      "n_unique_sfs": 47,
+      "core_seq_id_mean_pct": 15.07,
+      "surf_seq_id_mean_pct": 9.71,
+      "delta_id_core_minus_surf_pct": 5.35,
+      "delta_id_ci95_pct": [
+        3.67,
+        6.78
+      ],
+      "wilcoxon_p_core_vs_surf_id": 0.0,
+      "pct_pairs_core_id_gt_surf_id": 74.15,
+      "core_ca_rmsd_median_A": 2.274,
+      "surf_ca_rmsd_median_A": 3.367,
+      "delta_rmsd_surf_minus_core_mean_A": 1.095,
+      "delta_rmsd_ci95_A": [
+        0.845,
+        1.477
+      ],
+      "wilcoxon_p_surf_vs_core_rmsd": 0.0,
+      "pct_pairs_surf_rmsd_gt_core_rmsd": 97.66,
+      "median_abs_delta_surf_charge_per_res_pH55": 0.0525,
+      "median_abs_delta_surf_hydro_kd": 0.3415,
+      "median_abs_delta_core_hydro_kd": 0.3346,
+      "wilcoxon_p_surf_vs_core_hydro_div": 0.006315868614025424,
+      "pct_pairs_disulfide_remodeling_ge1": 60.54
+    },
+    {
+      "tier": "CrossPhylum_SUSS_alnTM50",
+      "n_pairs_analyzed": 9650,
+      "n_unique_sfs": 61,
+      "core_seq_id_mean_pct": 14.39,
+      "surf_seq_id_mean_pct": 9.62,
+      "delta_id_core_minus_surf_pct": 4.77,
+      "delta_id_ci95_pct": [
+        3.55,
+        6.03
+      ],
+      "wilcoxon_p_core_vs_surf_id": 0.0,
+      "pct_pairs_core_id_gt_surf_id": 70.03,
+      "core_ca_rmsd_median_A": 2.355,
+      "surf_ca_rmsd_median_A": 3.547,
+      "delta_rmsd_surf_minus_core_mean_A": 1.179,
+      "delta_rmsd_ci95_A": [
+        0.936,
+        1.44
+      ],
+      "wilcoxon_p_surf_vs_core_rmsd": 0.0,
+      "pct_pairs_surf_rmsd_gt_core_rmsd": 97.3,
+      "median_abs_delta_surf_charge_per_res_pH55": 0.055,
+      "median_abs_delta_surf_hydro_kd": 0.3462,
+      "median_abs_delta_core_hydro_kd": 0.3701,
+      "wilcoxon_p_surf_vs_core_hydro_div": 5.393619817356025e-17,
+      "pct_pairs_disulfide_remodeling_ge1": 67.38
+    },
+    {
+      "tier": "CrossPhylum_All_minTM50",
+      "n_pairs_analyzed": 5316,
+      "n_unique_sfs": 60,
+      "core_seq_id_mean_pct": 18.17,
+      "surf_seq_id_mean_pct": 10.82,
+      "delta_id_core_minus_surf_pct": 7.35,
+      "delta_id_ci95_pct": [
+        5.72,
+        10.36
+      ],
+      "wilcoxon_p_core_vs_surf_id": 0.0,
+      "pct_pairs_core_id_gt_surf_id": 77.28,
+      "core_ca_rmsd_median_A": 2.149,
+      "surf_ca_rmsd_median_A": 3.278,
+      "delta_rmsd_surf_minus_core_mean_A": 1.115,
+      "delta_rmsd_ci95_A": [
+        0.871,
+        1.452
+      ],
+      "wilcoxon_p_surf_vs_core_rmsd": 0.0,
+      "pct_pairs_surf_rmsd_gt_core_rmsd": 97.91,
+      "median_abs_delta_surf_charge_per_res_pH55": 0.052,
+      "median_abs_delta_surf_hydro_kd": 0.3397,
+      "median_abs_delta_core_hydro_kd": 0.3143,
+      "wilcoxon_p_surf_vs_core_hydro_div": 0.5224716694620026,
+      "pct_pairs_disulfide_remodeling_ge1": 58.11
+    }
+  ],
+  "core47_compartment_stratification": {
+    "annotated_dominated_lt50pct_dark": {
+      "n_sf": 35,
+      "spearman_rho": 0.1894,
+      "p_two_sided": 0.276
+    },
+    "dark_dominated_ge50pct_dark": {
+      "n_sf": 12,
+      "spearman_rho": -0.3217,
+      "p_two_sided": 0.3079
+    }
+  },
+  "surface_divergence_vs_abs_delta_bsi": {
+    "med_core_rmsd": {
+      "n_sf": 36,
+      "spearman_rho_vs_abs_delta_bsi": 0.0172,
+      "p_two_sided": 0.9205
+    },
+    "med_surf_rmsd": {
+      "n_sf": 36,
+      "spearman_rho_vs_abs_delta_bsi": -0.0402,
+      "p_two_sided": 0.8161
+    },
+    "med_delta_rmsd": {
+      "n_sf": 36,
+      "spearman_rho_vs_abs_delta_bsi": -0.062,
+      "p_two_sided": 0.7193
+    },
+    "med_abs_dq55": {
+      "n_sf": 36,
+      "spearman_rho_vs_abs_delta_bsi": 0.2007,
+      "p_two_sided": 0.2406
+    },
+    "med_abs_dshyd": {
+      "n_sf": 36,
+      "spearman_rho_vs_abs_delta_bsi": -0.1236,
+      "p_two_sided": 0.4728
+    },
+    "med_abs_dss": {
+      "n_sf": 36,
+      "spearman_rho_vs_abs_delta_bsi": -0.1854,
+      "p_two_sided": 0.279
+    }
+  }
+}

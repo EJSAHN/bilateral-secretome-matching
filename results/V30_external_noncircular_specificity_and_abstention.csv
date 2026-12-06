@@ -1,0 +1,13 @@
+kingdom_group,evaluation_mode,n_elig_queries_total,n_elig_queries_hsf_in_atlas,n_assigned_total,n_assigned_with_1hsf_target,n_same_hsf_correct,pct_same_hsf_precision,n_same_top_diff_hsf_discordant,pct_same_top_diff_hsf,n_diff_top_error,pct_diff_top_error,ci_status_diff_top,full_denom_same_hsf_recall_pct
+Fungi_Unseen_Genera,R1_alnTM_AllAssigned,531,502,496,452,447,98.89,2,0.44,3,0.66,positive_event_observed,89.04
+Fungi_Unseen_Genera,R2_minTM_AllAssigned,531,502,462,433,432,99.77,1,0.23,0,0.0,NA_zero_event_bootstrap_degenerate,86.06
+Fungi_Unseen_Genera,Calibrated_HIGH_CONF_PURE,531,502,435,408,407,99.75,1,0.25,0,0.0,NA_zero_event_bootstrap_degenerate,81.08
+Fungi_Unseen_Genera,Calibrated_CAUTION_MIXED_OR_PARTIAL,531,502,61,49,45,91.84,1,2.04,3,6.12,positive_event_observed,8.96
+Oomycota_Outgroup,R1_alnTM_AllAssigned,137,95,90,81,79,97.53,1,1.23,1,1.23,positive_event_observed,83.16
+Oomycota_Outgroup,R2_minTM_AllAssigned,137,95,69,66,65,98.48,1,1.52,0,0.0,NA_zero_event_bootstrap_degenerate,68.42
+Oomycota_Outgroup,Calibrated_HIGH_CONF_PURE,137,95,63,60,59,98.33,1,1.67,0,0.0,NA_zero_event_bootstrap_degenerate,62.11
+Oomycota_Outgroup,Calibrated_CAUTION_MIXED_OR_PARTIAL,137,95,27,21,20,95.24,0,0.0,1,4.76,positive_event_observed,21.05
+ALL_EXTERNAL_10SP,R1_alnTM_AllAssigned,668,597,586,533,526,98.69,3,0.56,4,0.75,positive_event_observed,88.11
+ALL_EXTERNAL_10SP,R2_minTM_AllAssigned,668,597,531,499,497,99.6,2,0.4,0,0.0,NA_zero_event_bootstrap_degenerate,83.25
+ALL_EXTERNAL_10SP,Calibrated_HIGH_CONF_PURE,668,597,498,468,466,99.57,2,0.43,0,0.0,NA_zero_event_bootstrap_degenerate,78.06
+ALL_EXTERNAL_10SP,Calibrated_CAUTION_MIXED_OR_PARTIAL,668,597,88,70,65,92.86,1,1.43,4,5.71,positive_event_observed,10.89

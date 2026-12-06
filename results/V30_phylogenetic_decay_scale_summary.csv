@@ -1,0 +1,7 @@
+taxonomic_scale,n_pairs,R1_median_rho,R1_iqr_lo,R1_iqr_hi,R1_median_disattenuated,R2_median_rho,R2_iqr_lo,R2_iqr_hi,R2_median_disattenuated
+0_Replicate_Reliability_Ceiling,11,0.8912,0.6717,0.9398,1.0,0.8894,0.6793,0.9465,1.0
+1_Within_Species,2,0.6589,0.6439,0.6739,1.0426,0.6542,0.6257,0.6827,0.9658
+2_Within_Genus,16,0.1047,0.0386,0.3703,0.1593,0.0805,-0.0315,0.3665,0.117
+3_Within_Class_Diff_Order,6,-0.1413,-0.2432,-0.0605,-0.1725,-0.0715,-0.2122,-0.0266,-0.0749
+3b_Within_Phylum_Diff_Class,3,0.1862,0.0751,0.2131,0.2091,-0.0127,-0.0467,-0.0083,-0.0136
+4_Cross_Phylum_gt500Myr,28,-0.0389,-0.1473,0.0407,-0.0497,-0.0605,-0.1393,0.0174,-0.0769

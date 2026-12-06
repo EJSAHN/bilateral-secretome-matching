@@ -1,0 +1,8 @@
+fold_family,pdb_chains,n_foldseek_screened,n_official_maxtm50,n_official_maxtm50_basidio,n_official_maxtm50_asco,n_official_mintm50,n_below_official_50,med_official_maxtm_confirmed,max_official_maxtm_confirmed,dominant_sf_tm1,confirmed_sf_breakdown
+Cerato-platanin,3M3G_A,64,64,57,7,45,0,0.7304,0.9761,SF0013,SF0013:64
+MAX,5ZNG_C/6FUD_B/6G10_C/6R8M_C/7B1I_C,23,21,0,21,15,2,0.6239,0.9909,SF0020,SF0020:21
+NLP,3ST1_A/3GNU_P,9,9,6,3,9,0,0.9875,0.9988,SF0037,SF0037:9
+LysM,4B8V_A,3,3,0,3,2,0,0.6349,0.9071,SF0063,SF0063:3
+LARS,6ZUS_A/7B76_A,3,3,1,2,0,0,0.5593,0.5737,SF0003,SF0003:3
+SIN1/SIB1 (Model 1),7EAU_A,3,2,0,2,2,1,0.615,0.6626,SF0018,SINGLE_A0AAE0DBQ7:1; SF0018:1
+SnTox3,6WES_A,0,0,0,0,0,0,,,,

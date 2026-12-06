@@ -1,0 +1,10 @@
+v31_metadata_bin,n_contrast_pairs,n_unique_species_involved,R1_median_rho,R1_min_rho,R1_max_rho,R2_median_rho,R2_min_rho,R2_max_rho,R2_median_disatt
+1_Within_Species_Condition,2,2,0.6589,0.6288,0.689,0.6542,0.5971,0.7113,0.9658
+2a_Within_Genus_Foliar_Foliar,3,3,0.4232,0.3527,0.5653,0.4019,0.3547,0.5386,0.423
+2b_Within_Genus_Cacao_Stem_vs_ControlledPod,1,2,0.5476,0.5476,0.5476,0.5535,0.5535,0.5535,0.6266
+2c_Within_Genus_Cacao_Stem_vs_FieldPod,1,2,0.5283,0.5283,0.5283,0.4488,0.4488,0.4488,0.5808
+2d_Within_Genus_Root_vs_Root,2,2,0.0486,-0.0426,0.1399,0.0092,-0.045,0.0634,0.0166
+2e_Within_Genus_Foliar_vs_Root,9,5,0.0414,-0.0158,0.2669,0.0243,-0.1202,0.1192,0.0342
+3a_Within_Class_Diff_Order,6,6,-0.1413,-0.3615,0.0732,-0.0715,-0.2489,0.0277,-0.0749
+3b_Within_Phylum_Diff_Class,3,3,0.1862,-0.036,0.2399,-0.0127,-0.0808,-0.0039,-0.0136
+4_Cross_Phylum_gt500Myr,28,9,-0.0389,-0.3908,0.4502,-0.0605,-0.2986,0.1416,-0.0769

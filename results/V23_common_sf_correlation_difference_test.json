@@ -1,0 +1,15 @@
+{
+  "n_common_4sp_sfs": 38,
+  "delta_rho_monilio_minus_cp": 0.3554,
+  "delta_rho_monilio_ci95": [
+    -0.1026,
+    0.783
+  ],
+  "p_boot_monilio_gt_cp": 0.06349,
+  "delta_rho_colleto_minus_cp": 0.091,
+  "delta_rho_colleto_ci95": [
+    -0.484,
+    0.6391
+  ],
+  "p_boot_colleto_gt_cp": 0.37976
+}

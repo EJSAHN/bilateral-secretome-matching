@@ -1,0 +1,70 @@
+{
+  "protocol_version": "2.4",
+  "amends": "protocol_v2_3_amendment.json",
+  "amended_utc": "2026-12-05T01:23:40Z",
+  "seed": 20261203,
+  "release_separation_policy": "Pure V2.3 closeout artifacts (archive_v2_3/ and EXTERNAL_AI_REVIEW_PACK_v2.3.zip) remain strictly untouched; V2.4 adds an independent computational specificity and family/genus-holdout benchmark packaged separately as V2.4.",
+  "scope_boundary": "Computational structural-specificity validation only; experimental functional characterization of candidate effectors (including SIN1-like candidates) remains future wet-lab work.",
+  "non_circular_ground_truth": {
+    "protein_universe": "2,520 direct AFDB v6 mature SSPs (pLDDT >= 70) from V2.3 frozen atlas (secretome_32sp_suss_atlas_v23.csv.gz).",
+    "zero_tm_filtering_rule": "Neither positive nor negative ground-truth pairs may be selected, filtered, or stratified using Foldseek scores, TM-scores, or structural-cluster assignments.",
+    "deduplication_rule": "Retain strictly <= 1 protein per seq30 cluster (deterministic selection: highest mean_plddt, tie-break by lexicographically smallest accession) so zero seq30 cluster or reference scaffold can appear twice in any pair or across splits.",
+    "cross_genus_rule": "All positive and negative pairs must connect two strictly distinct fungal genera (genus_a != genus_b).",
+    "primary_ontology": {
+      "name": "CATH-Gene3D Homologous Superfamily (C.A.T.H)",
+      "eligible_proteins": "Single-domain proteins with exactly 1 CATH Homologous Superfamily (C.A.T.H) and 1 CATH Topology (C.A.T) annotation.",
+      "positive_definition": "Same CATH Homologous Superfamily (C.A.T.H), distinct seq30 cluster, distinct genus.",
+      "negative_definition_primary": "Different CATH Topology (C.A.T), distinct seq30 cluster, distinct genus, AND strictly zero shared CATH, SCOPe SUPERFAMILY (SSF), Pfam, or InterPro annotations.",
+      "negative_definition_ultra_strict_class": "Subset of primary negatives with strictly different CATH Class (C_a != C_b; e.g., all-alpha vs all-beta vs alpha/beta).",
+      "fold_topology_tier": "Secondary CATH Topology (C.A.T) tier where positives share C.A.T (including cross-HSF superfold pairs) evaluated against the same distinct-C.A.T zero-shared-annotation negatives."
+    },
+    "orthogonal_secondary_ontology": {
+      "name": "SCOPe SUPERFAMILY (SSF)",
+      "eligible_proteins": "Single-domain proteins with exactly 1 SCOPe SUPERFAMILY (SSF) annotation, deduplicated to <= 1 protein per seq30 cluster.",
+      "positive_definition": "Same SCOPe SSF, distinct seq30 cluster, distinct genus.",
+      "negative_definition": "Different SCOPe SSF, distinct seq30 cluster, distinct genus, AND strictly zero shared CATH Topology (C.A.T), SCOPe SSF, Pfam, or InterPro annotations."
+    }
+  },
+  "covariate_matching": {
+    "matching_ratio": "1:1 without replacement on negative pairs (matched to every primary positive pair), audited alongside the full unmatched distinct-topology negative universe.",
+    "exact_blocking_strata": [
+      "is_cross_phylum (phylum_a != phylum_b)",
+      "is_short_cys_rich (max(mature_len_a, mature_len_b) <= 160 AND min(cys_pct_a, cys_pct_b) >= 2.0)"
+    ],
+    "continuous_matching_covariates": [
+      "mean_mature_len = 0.5 * (L_a + L_b)",
+      "len_ratio = min(L_a, L_b) / max(L_a, L_b)",
+      "mean_pair_plddt = 0.5 * (pLDDT_a + pLDDT_b)",
+      "mean_pair_cys_pct = 0.5 * (cys_pct_a + cys_pct_b)",
+      "abs_diff_cys_pct = abs(cys_pct_a - cys_pct_b)"
+    ],
+    "distance_metric": "Standardized Euclidean distance using positive-set standard deviations, deterministic greedy matching ordered by rarity of stratum and pair key, reporting pre- and post-matching standardized mean differences (SMD) across all 5 covariates."
+  },
+  "fixed_prespecified_methods_no_tuning": {
+    "rule": "Use exact frozen V2.3 atlas decision rules with ZERO post-hoc threshold tuning; report full results transparently regardless of whether FPR in short Cys-rich SSPs is high or low.",
+    "methods": [
+      "V23_Type1_alnTM_exact: directed or undirected Foldseek Type 1 hit with alntm_exact_inclusive >= 0.50 and min_cov >= 0.50",
+      "V23_Type1_minTM_exact: directed or undirected Foldseek Type 1 hit with mintm_exact >= 0.50 and min_cov >= 0.50",
+      "V23_Type2_3DiAA_alnTM_exact: directed or undirected Foldseek Type 2 hit with alntm_exact_inclusive >= 0.50, min_cov >= 0.50, and E <= 1e-3",
+      "Sequence_Union: MMseqs2 Pairwise OR 3-iteration Profile hit with E <= 1e-3 and min_cov >= 0.50"
+    ]
+  },
+  "prespecified_strata": [
+    "All_Pairs",
+    "Remote_SeqUnion_Missed (positives missed by Sequence_Union vs matched negatives)",
+    "Cross_Phylum (Ascomycota vs Basidiomycota)",
+    "Short_CysRich_SSPs (max_len <= 160 aa AND min_cys_pct >= 2.0%)",
+    "Longer_or_LowCys_SSPs (complement of Short_CysRich_SSPs)"
+  ],
+  "exhaustive_continuous_tmalign_panel": {
+    "purpose": "Evaluate continuous official TMalign.cpp (20220412) score distributions (qTM, tTM, minTM, maxTM), AUROC, AUPRC, and prefilter-free TM>=0.50 FPR on a deterministic family-capped balanced covariate-matched panel without Foldseek prefilter censoring.",
+    "sampling_rule": "Include 100% of Short_CysRich_SSPs CATH_HSF positive pairs plus deterministically up to 8 randomly sampled (seed=20261203) non-short positive pairs per CATH_HSF family, paired with their exact 1:1 covariate-matched distinct-topology negative pairs."
+  },
+  "uncertainty_and_holdout": {
+    "bootstrap_B": 5000,
+    "family_cluster_bootstrap": "Resample independent fold families (CATH_HSF C.A.T.H / CATH_Top C.A.T / SCOPe SSF) with replacement for both family-balanced (macro) and pair-weighted (micro) sensitivity 95% CIs.",
+    "negative_topology_and_genus_bootstrap": "For matched and full-universe negative FPR, compute both CATH-topology cluster bootstrap 95% CIs (resampling independent topologies) and genus-cluster bootstrap 95% CIs (resampling independent genera) so reused proteins never produce artificially narrow CIs.",
+    "leave_one_genus_out": "Evaluate sensitivity (all and remote Seq-Union-missed) and matched-negative FPR holding out each of the 18 genera in turn (cross-genus pairs with exactly one endpoint in the held-out genus), reporting macro-mean, median, IQR, and min-max across genera.",
+    "af2_training_independence_caveat": "Explicitly state in protocol, results, and discussion that leave-one-genus-out testing assesses cross-genus generalization across fungi and does NOT guarantee independence from AlphaFold2's PDB structural training corpus."
+  }
+}

@@ -1,0 +1,15 @@
+cath_topology,stratum_role,n_distinct_hsfs_in_pool,n_pairs,n_pass_tm1_aln50,rate_pass_tm1_aln50,n_pass_tm1_min50,rate_pass_tm1_min50,n_pass_tm2_3diaa,rate_pass_tm2_3diaa,n_pass_seq_union,rate_pass_seq_union
+ALL_SAME_TOP_DIFF_HSF,ontology_discordance_challenge_NOT_primary_negative,182,7400,459,0.062027027027027025,144,0.01945945945945946,19,0.0025675675675675674,0,0.0
+3.40.50,ontology_discordance_challenge_NOT_primary_negative,15,4770,33,0.006918238993710692,2,0.0004192872117400419,0,0.0,0,0.0
+2.60.120,ontology_discordance_challenge_NOT_primary_negative,8,1332,156,0.11711711711711711,46,0.03453453453453453,12,0.009009009009009009,0,0.0
+3.20.20,ontology_discordance_challenge_NOT_primary_negative,8,945,229,0.24232804232804234,85,0.08994708994708994,1,0.0010582010582010583,0,0.0
+2.60.40,ontology_discordance_challenge_NOT_primary_negative,8,223,11,0.04932735426008968,1,0.004484304932735426,0,0.0,0,0.0
+2.120.10,ontology_discordance_challenge_NOT_primary_negative,4,55,25,0.45454545454545453,9,0.16363636363636364,5,0.09090909090909091,0,0.0
+3.10.450,ontology_discordance_challenge_NOT_primary_negative,2,49,0,0.0,0,0.0,0,0.0,0,0.0
+3.30.70,ontology_discordance_challenge_NOT_primary_negative,2,8,0,0.0,0,0.0,0,0.0,0,0.0
+2.70.50,ontology_discordance_challenge_NOT_primary_negative,2,7,4,0.5714285714285714,0,0.0,1,0.14285714285714285,0,0.0
+1.50.10,ontology_discordance_challenge_NOT_primary_negative,2,5,1,0.2,1,0.2,0,0.0,0,0.0
+2.70.98,ontology_discordance_challenge_NOT_primary_negative,2,2,0,0.0,0,0.0,0,0.0,0,0.0
+3.30.1330,ontology_discordance_challenge_NOT_primary_negative,2,2,0,0.0,0,0.0,0,0.0,0,0.0
+1.20.120,ontology_discordance_challenge_NOT_primary_negative,2,1,0,0.0,0,0.0,0,0.0,0,0.0
+3.40.630,ontology_discordance_challenge_NOT_primary_negative,2,1,0,0.0,0,0.0,0,0.0,0,0.0

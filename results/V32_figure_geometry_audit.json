@@ -1,0 +1,94 @@
+[
+  {
+    "figure": "v32_fig1_external_rescue_and_tiers",
+    "width_in": 6.23,
+    "height_in": 5.71,
+    "width_le_650": true,
+    "min_base_font_pt": 6.0,
+    "min_all_glyph_pt": 4.2,
+    "clipped_spans": 0,
+    "n_horizontal_overlaps": 0,
+    "sample_overlaps": []
+  },
+  {
+    "figure": "v32_fig2_pareto_bridge_chimerism",
+    "width_in": 5.37,
+    "height_in": 4.78,
+    "width_le_650": true,
+    "min_base_font_pt": 6.0,
+    "min_all_glyph_pt": 6.0,
+    "clipped_spans": 0,
+    "n_horizontal_overlaps": 0,
+    "sample_overlaps": []
+  },
+  {
+    "figure": "v32_fig3_specificity_calibration_and_ablation",
+    "width_in": 5.38,
+    "height_in": 4.8,
+    "width_le_650": true,
+    "min_base_font_pt": 5.95,
+    "min_all_glyph_pt": 5.95,
+    "clipped_spans": 0,
+    "n_horizontal_overlaps": 0,
+    "sample_overlaps": []
+  },
+  {
+    "figure": "v32_fig4_expression_positive_control_and_decay",
+    "width_in": 6.11,
+    "height_in": 5.28,
+    "width_le_650": true,
+    "min_base_font_pt": 5.95,
+    "min_all_glyph_pt": 4.2,
+    "clipped_spans": 0,
+    "n_horizontal_overlaps": 0,
+    "sample_overlaps": []
+  },
+  {
+    "figure": "v32_fig5_core_surface_mechanistic_baseline",
+    "width_in": 5.52,
+    "height_in": 4.61,
+    "width_le_650": true,
+    "min_base_font_pt": 5.95,
+    "min_all_glyph_pt": 4.2,
+    "clipped_spans": 0,
+    "n_horizontal_overlaps": 0,
+    "sample_overlaps": []
+  },
+  {
+    "figure": "v32_fig6_archetypes_and_atlas_resource",
+    "width_in": 5.52,
+    "height_in": 4.81,
+    "width_le_650": true,
+    "min_base_font_pt": 6.0,
+    "min_all_glyph_pt": 6.0,
+    "clipped_spans": 0,
+    "n_horizontal_overlaps": 11,
+    "sample_overlaps": [
+      [
+        ".",
+        "gra",
+        0.61
+      ],
+      [
+        ".",
+        "gra",
+        0.61
+      ],
+      [
+        "gra",
+        "A",
+        0.36
+      ],
+      [
+        ".",
+        "ost",
+        0.61
+      ],
+      [
+        ".",
+        "cin",
+        0.61
+      ]
+    ]
+  }
+]

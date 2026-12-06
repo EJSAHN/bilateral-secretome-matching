@@ -1,0 +1,7 @@
+method,score_metric,n_ext_universe,n_covered_max,max_coverage_pct,total_errors_at_max,aurc_full_covered_pct,aurc_matched_top500_cov74p85_pct,n_common_q_struct4,aurc_common_query_set_pct
+R1_alnTM,alntm_exact_inclusive,668,568,85.03,6,0.2782,0.2263,541,0.2535
+R2_minTM,mintm_exact,668,568,85.03,4,0.0288,0.0,541,0.0041
+R2_minTM_TopPureRef,mintm_exact,668,496,74.25,7,0.0553,,475,0.027
+R4_3DiAA_pure_alnTM,alntm_exact_inclusive,668,547,81.89,2,0.1747,0.1552,541,0.1726
+R4_3DiAA_reranked_minTM,mintm_exact,668,547,81.89,1,0.0092,0.0,541,0.0073
+Sequence_Union_negLog10E,neg_log10_e,668,465,69.61,0,0.0,,462,0.0

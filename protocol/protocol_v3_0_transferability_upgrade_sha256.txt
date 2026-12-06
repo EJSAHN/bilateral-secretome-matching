@@ -1,0 +1,1 @@
+d4631b771679f63c1eab4e3eef309d6c9372315d9ad9e275a2b8944c51a26d91  protocol_v3_0_transferability_upgrade.json

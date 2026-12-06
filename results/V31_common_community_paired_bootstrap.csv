@@ -1,0 +1,7 @@
+config_id,description,n_common_comms,n_wg_pairs,n_cp_pairs,mean_wg_rho,mean_cp_rho,diff_wg_minus_cp,boot_ci95_lo,boot_ci95_hi,ci_includes_zero,n_boot_B,seed,analysis_status
+Core5_Common_R1_All,All 5 core hemibiotrophs (includes Corb peel-vs-leaf & Mper bridge),31,4,6,0.2532,-0.0268,0.28,-0.0659,0.6418,True,10000,20261205,post_audit_exploratory_conditional_on_sampled_species
+Core5_Common_R2_All,All 5 core hemibiotrophs on common R2 communities (no purity filter),29,4,6,0.2696,-0.0163,0.2858,-0.0212,0.5912,True,10000,20261205,post_audit_exploratory_conditional_on_sampled_species
+Core5_Common_R2_TopPureGe2,"All 5 core hemibiotrophs on annotation-pure (>=2 CATH, topology concordant) common R2 communities",22,4,6,0.3676,-0.0088,0.3764,0.0154,0.7157,False,10000,20261205,post_audit_exploratory_conditional_on_sampled_species
+Core4_NoCorb_Common_R2_All,Core-4 sensitivity excluding C. orbiculare (removes peel-vs-leaf fraction co-variation),38,2,4,0.2701,-0.0095,0.2796,-0.0048,0.5693,True,10000,20261205,post_audit_exploratory_conditional_on_sampled_species
+Core4_NoCorb_Common_R2_TopPureGe2,"Core-4 sensitivity excluding C. orbiculare, annotation-pure common R2 communities",26,2,4,0.2797,-0.0556,0.3352,-0.0537,0.723,True,10000,20261205,post_audit_exploratory_conditional_on_sampled_species
+NoBridge4_Common_R2_All,"Bridge-excluded sensitivity (M. roreri + 3 Colletotrichum spp., zero cross-species RBH)",30,3,3,0.2222,-0.0573,0.2796,-0.1263,0.6942,True,10000,20261205,post_audit_exploratory_conditional_on_sampled_species

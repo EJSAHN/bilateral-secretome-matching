@@ -1,0 +1,7 @@
+kingdom_group,method,n_ext_1hsf_queries,n_atlas_1hsf_targets,n_same_hsf_pairs_univ,n_tp,tpr_micro_pct,n_diff_top_pairs_univ,n_fp_diff_top,fpr_full_diff_top_pct,ci_status
+Fungi_Unseen_Genera,External_T1_alnTM50,531,998,11828,6415,54.24,502074,215,0.04282,positive_event_observed
+Fungi_Unseen_Genera,External_T1_minTM50,531,998,11828,5117,43.26,502074,100,0.01992,positive_event_observed
+Fungi_Unseen_Genera,External_T2_3DiAA,531,998,11828,4340,36.69,502074,25,0.00498,positive_event_observed
+Oomycota_Outgroup,External_T1_alnTM50,137,998,1868,835,44.7,131941,95,0.072,positive_event_observed
+Oomycota_Outgroup,External_T1_minTM50,137,998,1868,504,26.98,131941,8,0.00606,positive_event_observed
+Oomycota_Outgroup,External_T2_3DiAA,137,998,1868,510,27.3,131941,55,0.04169,positive_event_observed

@@ -1,0 +1,11 @@
+kingdom_group,phylum,short,lifestyle,n_direct_plddt70_full_denom,n_seq_union_hit,pct_seq_union_hit,n_seq_union_orphans,n_orph_rescued_aln50,pct_orph_rescued_aln50,n_orph_rescued_min50,pct_orph_rescued_min50,n_orph_rescued_3diaa,pct_orph_rescued_3diaa,n_pdb_archetype_confirmed,n_rec_high_conf_pure,pct_rec_high_conf_pure,n_rec_caution,pct_rec_caution,n_rec_abstain,pct_rec_abstain
+Fungi_Unseen_Genera,Ascomycota,Anid,Saprotroph,167,137,82.04,30,23,76.67,16,53.33,13,43.33,3,124,74.25,31,18.56,12,7.19
+Fungi_Unseen_Genera,Ascomycota,Bgra,Biotroph,122,42,34.43,80,53,66.25,40,50.0,17,21.25,3,74,60.66,20,16.39,28,22.95
+Fungi_Unseen_Genera,Ascomycota,Lmac,Hemibiotroph,244,197,80.74,47,36,76.6,27,57.45,26,55.32,3,190,77.87,36,14.75,18,7.38
+Fungi_Unseen_Genera,Ascomycota,Pnod,Necrotroph,291,212,72.85,79,67,84.81,54,68.35,48,60.76,7,220,75.6,49,16.84,22,7.56
+Fungi_Unseen_Genera,Basidiomycota,Hirr,Hemibiotroph,112,100,89.29,12,6,50.0,5,41.67,4,33.33,5,80,71.43,22,19.64,10,8.93
+Fungi_Unseen_Genera,Basidiomycota,Msil,Biotroph,49,33,67.35,16,7,43.75,5,31.25,2,12.5,1,32,65.31,6,12.24,11,22.45
+Fungi_Unseen_Genera,Basidiomycota,Ppac,Biotroph,73,63,86.3,10,2,20.0,1,10.0,1,10.0,2,47,64.38,13,17.81,13,17.81
+Fungi_Unseen_Genera,Basidiomycota,Tlae,Biotroph,90,60,66.67,30,14,46.67,8,26.67,5,16.67,3,54,60.0,17,18.89,19,21.11
+Oomycota_Outgroup,Oomycota,Hara,Biotroph,66,17,25.76,49,19,38.78,10,20.41,9,18.37,0,22,33.33,14,21.21,30,45.45
+Oomycota_Outgroup,Oomycota,Psoj,Hemibiotroph,231,56,24.24,175,51,29.14,27,15.43,26,14.86,3,66,28.57,33,14.29,132,57.14

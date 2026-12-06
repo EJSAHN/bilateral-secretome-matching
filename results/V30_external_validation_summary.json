@@ -1,0 +1,19 @@
+{
+  "protocol_version": "3.0_transferability_and_mechanistic_upgrade",
+  "zero_genus_overlap_verified": true,
+  "af2_pdb_training_independence_caveat": "External taxonomic validation tests pipeline and atlas transferability to unseen genera; independence from AlphaFold2's PDB structural training corpus was not established.",
+  "fungi_unseen_8genera": {
+    "n_direct_plddt70": 1148,
+    "n_seq_union_orphans": 304,
+    "pct_orph_rescued_aln50": 68.42,
+    "pct_orph_rescued_min50": 51.32,
+    "pct_orph_rescued_3diaa": 38.16
+  },
+  "oomycota_outgroup_2genera": {
+    "n_direct_plddt70": 297,
+    "n_seq_union_orphans": 224,
+    "pct_orph_rescued_aln50": 31.25,
+    "pct_orph_rescued_min50": 16.52,
+    "pct_orph_rescued_3diaa": 15.62
+  }
+}

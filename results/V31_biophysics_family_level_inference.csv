@@ -1,0 +1,4 @@
+analysis_unit,n_pairs,n_clusters,clusters_core_id_gt_surf,family_wilcoxon_p_delta_id,pair_weighted_delta_id_pct,cluster_ci95_delta_id_pct,clusters_surf_rmsd_gt_core,family_wilcoxon_p_delta_rmsd,pair_weighted_delta_rmsd_A,cluster_ci95_delta_rmsd_A,pct_pairs_different_predicted_disulfide_counts
+All_4572_by_sf_a_47SFs,4572,47,44/47,3.504396772768814e-10,5.35,"[+3.68, +6.83]",46/47,2.842170943040401e-14,1.095,"[+0.843, +1.477]",60.54
+All_4572_by_ConnectedComponent,4572,44,41/44,1.1319798431941308e-09,5.35,"[+3.85, +7.08]",43/44,2.2737367544323206e-13,1.095,"[+0.838, +1.517]",60.54
+Same_R1_SF_Only_4568_by_sf_a,4568,47,44/47,3.091003009103588e-10,5.35,"[+3.66, +6.81]",46/47,2.842170943040401e-14,1.095,"[+0.843, +1.478]",60.51

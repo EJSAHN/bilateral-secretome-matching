@@ -1,0 +1,16 @@
+host_species,host_code,target_class,accession,protein_name,precursor_len,signal_end,mature_len,mean_plddt,afdb_ver,target_class_v2,v2_curation_note
+Theobroma cacao,Tcac,PR1_CAP,A0A061DYW2,Pathogenesis-related protein 1,159,23,136,98.07,6,PR1_CAP,Curated AFDB v6 host target structure; H4 rigid-body docking demoted out of main text
+Theobroma cacao,Tcac,Chitinase_GH19,Q41596,Endochitinase 1 (EC 3.2.1.14),321,21,300,92.14,6,Chitinase_GH19,Curated AFDB v6 host target structure; H4 rigid-body docking demoted out of main text
+Theobroma cacao,Tcac,MAPK_MPK,A0A061GXY1,Mitogen-activated protein kinase (EC 2.7.11.24),375,0,375,89.93,6,MAPK_MPK,Curated AFDB v6 host target structure; H4 rigid-body docking demoted out of main text
+Theobroma cacao,Tcac,NLR_HMA,A0A061GZF7,"Heavy metal transport/detoxification superfamily protein, putative",75,0,75,93.03,6,HMA_HIPP_Domain,Relabeled from V1 'NLR_HMA' to 'HMA_HIPP_Domain' (short 75-128 aa HMA/HIPP proteins lacking verified NB-ARC/LRR domains); H4 rigid-body docking demoted out of main text
+Theobroma cacao,Tcac,PLCP_C1A,A0A061GL56,cathepsin H (EC 3.4.22.16),355,20,335,94.51,6,PLCP_C1A,Curated AFDB v6 host target structure; H4 rigid-body docking demoted out of main text
+Coffea arabica,Cara,PR1_CAP,A0A6P6XEB4,Pathogenesis-related protein 1A-like,166,24,120,92.6,6,PR1_CAP,Curated AFDB v6 host target structure; H4 rigid-body docking demoted out of main text
+Coffea arabica,Cara,Chitinase_GH19,A0A6P6V748,chitinase (EC 3.2.1.14),273,24,249,93.9,6,Chitinase_GH19,Curated AFDB v6 host target structure; H4 rigid-body docking demoted out of main text
+Coffea arabica,Cara,MAPK_MPK,A0A6P6WS38,Mitogen-activated protein kinase (EC 2.7.11.24),372,0,372,89.81,6,MAPK_MPK,Curated AFDB v6 host target structure; H4 rigid-body docking demoted out of main text
+Coffea arabica,Cara,NLR_HMA,A0A6P6S9V0,Heavy metal-associated isoprenylated plant protein 16-like,128,0,128,73.44,6,HMA_HIPP_Domain,Relabeled from V1 'NLR_HMA' to 'HMA_HIPP_Domain' (short 75-128 aa HMA/HIPP proteins lacking verified NB-ARC/LRR domains); H4 rigid-body docking demoted out of main text
+Coffea arabica,Cara,PLCP_C1A,A0A6P6TEX4,Cysteine protease XCP1,352,25,327,93.27,6,PLCP_C1A,Curated AFDB v6 host target structure; H4 rigid-body docking demoted out of main text
+Sorghum bicolor,Sbic,PR1_CAP,C5X3J7,SCP domain-containing protein,169,27,142,97.49,6,PR1_CAP,Curated AFDB v6 host target structure; H4 rigid-body docking demoted out of main text
+Sorghum bicolor,Sbic,Chitinase_GH19,C5YBF0,chitinase (EC 3.2.1.14),279,27,252,92.69,6,Chitinase_GH19,Curated AFDB v6 host target structure; H4 rigid-body docking demoted out of main text
+Sorghum bicolor,Sbic,MAPK_MPK,A0A1B6QNX6,Mitogen-activated protein kinase (EC 2.7.11.24),374,0,374,90.12,6,MAPK_MPK,Curated AFDB v6 host target structure; H4 rigid-body docking demoted out of main text
+Sorghum bicolor,Sbic,NLR_HMA,A0A1Z5RDB5,HMA domain-containing protein,88,0,88,77.89,6,HMA_HIPP_Domain,Relabeled from V1 'NLR_HMA' to 'HMA_HIPP_Domain' (short 75-128 aa HMA/HIPP proteins lacking verified NB-ARC/LRR domains); H4 rigid-body docking demoted out of main text
+Sorghum bicolor,Sbic,PLCP_C1A,A0A1B6QEF5,Peptidase C1A papain C-terminal domain-containing protein,316,30,286,91.97,6,PLCP_C1A,Curated AFDB v6 host target structure; H4 rigid-body docking demoted out of main text

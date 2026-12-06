@@ -1,0 +1,11 @@
+method,n_edges,n_comms,n_singletons,pct_singletons,n_comms_ge2_ann,n_mixed_top_comms,pct_proteins_in_mixed_top,weighted_top_purity,same_hsf_edges,same_hsf_retention_pct,sametop_diffhsf_edges,sametop_diffhsf_ratio_pct,cross_top_edges,cross_top_survival_pct
+R1_alnTM50_cov50,31687,459.0,326.0,12.94,66.0,16.0,49.21,0.9048,8111.0,100.0,842.0,100.0,369.0,100.0
+Control_CovOnly_alnTM50_cov70,23924,580.0,442.0,17.54,63.0,18.0,48.77,0.8901,6664.0,82.16,740.0,87.89,287.0,77.78
+Control_CovOnly_alnTM50_cov80,17194,749.0,600.0,23.81,66.0,16.0,41.15,0.9153,5045.0,62.2,540.0,64.13,192.0,52.03
+IntervalConsistent_R1_IoU50,31632,467.0,335.0,13.29,65.0,15.0,48.45,0.9046,8102.0,99.89,842.0,100.0,369.0,100.0
+IntervalConsistent_R1_IoU70,30046,531.0,391.0,15.52,67.0,16.0,46.75,0.9075,7755.0,95.61,796.0,94.54,300.0,81.3
+R2_minTM50_cov50,18502,804.0,591.0,23.45,90.0,6.0,11.75,0.9722,6355.0,78.35,258.0,30.64,136.0,36.86
+R2_plus_IntervalIoU50,18496,808.0,596.0,23.65,89.0,6.0,11.75,0.9722,6354.0,78.34,258.0,30.64,136.0,36.86
+R3_minTM50_JaccardPruned,18334,828.0,598.0,23.73,98.0,6.0,7.3,0.9734,6323.0,77.96,238.0,28.27,134.0,36.31
+R4_3DiAA_Local_Alternative,11881,923.0,680.0,26.98,99.0,4.0,7.3,0.9787,6053.0,74.63,35.0,4.16,20.0,5.42
+Null_WeightMatched_RandomEdgeDrop_SameN_as_R2 (B=50 mean),18502,,459.7,18.24,,,32.04,0.9245,,76.18,,,,29.84

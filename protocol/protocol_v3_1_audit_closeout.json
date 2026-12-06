@@ -1,0 +1,67 @@
+{
+  "protocol_version": "3.1_post_audit_closeout_and_polish",
+  "created_utc": "2026-12-05T23:55:00Z",
+  "post_external_audit_amendment": true,
+  "audit_target_zip": "EXTERNAL_AI_REVIEW_PACK_v3.0.zip",
+  "audit_target_sha256": "da4f676b1aeb29efac335ffd8d9815d34d3d4d2d2fb375b74643678e46a315e6",
+  "parent_protocols": [
+    "protocol_v1.json",
+    "protocol_v2_amendment.json",
+    "protocol_v2_1_amendment.json",
+    "protocol_v2_2_amendment.json",
+    "protocol_v2_3_amendment.json",
+    "protocol_v2_4_specificity_upgrade.json",
+    "protocol_v2_4_1_closeout.json",
+    "protocol_v3_0_transferability_upgrade.json"
+  ],
+  "retroactive_parent_edits": false,
+  "preserved_untouched_archives": [
+    "archive_v2_3",
+    "EXTERNAL_AI_REVIEW_PACK_v2.3.zip",
+    "archive_v2_4",
+    "EXTERNAL_AI_REVIEW_PACK_v2.4.zip",
+    "archive_v2_4_1",
+    "EXTERNAL_AI_REVIEW_PACK_v2.4.1.zip",
+    "archive_v2_4_2_mpmi_safetynet",
+    "archive_v3_0",
+    "EXTERNAL_AI_REVIEW_PACK_v3.0.zip"
+  ],
+  "recomputation_boundary": {
+    "preserved_unchanged": [
+      "Internal 92,506 official TMalign.cpp structural scores (V2.3)",
+      "Internal 1,172 exhaustive official TMalign.cpp continuous panel (V2.4)",
+      "Internal 32-species H1/H2/H3/RBH/IUT/cohesion base ledgers (V2.3/V2.4.1)",
+      "Four structural graphs R1, R2, R3, R4 (verified ARI = 1.0 by independent audit)"
+    ],
+    "v31_recomputed_or_added": [
+      "V31-1: Decoupled structural-match tier, reference community annotation support, and explicit 5-tier usage recommendation in query_suss_atlas.py (zero unresolved queries labeled PURE_FOLD).",
+      "V31-2: External risk-coverage error ablation separating R1, R2 minTM alone, R2+purity tiers, common-query vs full-mode denominators, and same-target vs changed-target shifts.",
+      "V31-3: External Sequence Union parity rerun matching internal MMseqs2 parameters (-s 7.5 -e 1e-3 -c 0.50 --cov-mode 0 --max-seqs 1000) plus symmetric reverse sensitivity and archived raw TSV/CIGAR outputs.",
+      "V31-4: Accurate graph terminology (nested global filters R1 supset R2 supset R3 plus alternative local graph R4), per-graph 5-seed Louvain stability, singleton/same-HSF tradeoff, and explicit full (53-60) vs annotation-pure (31-38) H3 counts.",
+      "V31-5: Explicit V31_contrast_metadata.csv driving tissue/organ bins (9 root-foliar, 2 root-root, 1 cacao stem-pod, 3 Basidiomycota diff-class), explicit C. orbiculare peel-vs-leaf disclosure & sensitivity, F. graminearum 48 vs 120 hpi provenance.",
+      "V31-6: Core-5 common-community comparisons (R1 n=31, R2 n=29, annotation-pure R2 n=22; explicitly flagged post-audit exploratory & 5-species conditional), detached reliability baseline, covered-subset prevalence null & analytical expected tie precision in out-of-species prediction.",
+      "V31-7: Predicted disulfide-count difference phrasing, family-level Wilcoxon & connected-component bootstrap inference (excluding 4 cross-community pairs sensitivity), protein/genus-disjoint SASA calibration CV, and length/Cys/pLDDT-matched dark-vs-annotated sensitivity.",
+      "V31-8: Cross-platform native Linux + Windows/WSL query_suss_atlas.py backend with end-to-end clean-folder smoke test, relative paths across M1/M2, and exported mature FASTA, 100-PDB residue RSA, replicate-level log2 expression, and L. maculans mapped gene profiles.",
+      "V31-9: Primary GSE213960 citation corrected to Zhao et al. (2024) DOI 10.1038/s41467-023-44491-6, external class column populated (1,445/1,445; 7 fungal classes), SnTox3 same-genus positive control vs cross-genus candidates separated, and full writing/figure/clean-code polish."
+    ]
+  },
+  "v30_protocol_vs_execution_deviations_documented": {
+    "sasa_calibration": "V3.0 executed offline Hamelryck HSE_up + 0.5*CN10 calibrated against exact 92-point Fibonacci Shrake-Rupley SASA on 100 local AFDB PDBs (instead of BioPython live-fetched CIFs); V3.1 retains this offline design and adds protein-grouped and genus-grouped out-of-sample CV plus exported residue RSA ledger.",
+    "reliability_estimator": "V3.0 executed analytical disjoint-replicate Spearman-Brown estimator across all disjoint replicate pairs (instead of B=1,000 random split-half); V3.1 documents parallel-measurement assumptions and adds raw replicate-level log2 expression tables for independent verification.",
+    "external_error_statistics": "V3.0 reported exact counts and exploratory Fisher exact P (instead of B=5,000 external cluster bootstrap); V3.1 adds per-genus and per-HSF error/coverage breakdowns, target reuse counts, and retains zero-event CI NA policy."
+  },
+  "seeds": {
+    "louvain_primary": 20261203,
+    "louvain_audit_sensitivity": [
+      20261203,
+      0,
+      1,
+      2,
+      3
+    ],
+    "v31_common_sf_paired_bootstrap_B10000": 20261205,
+    "v31_sasa_cv_split": 20263101,
+    "v31_biophysics_matched_control": 20263102,
+    "v31_prediction_perm": 20263103
+  }
+}

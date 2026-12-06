@@ -1,0 +1,24 @@
+{
+  "protocol_version": "2.4.1",
+  "amends": "protocol_v2_4_specificity_upgrade.json",
+  "amended_utc": "2026-12-05T03:27:03Z",
+  "seed": 20261203,
+  "closeout_scope": "Targeted V2.4.1 statistical reporting, terminology, ontology-discordance challenge, operational community annotation purity, and post-hoc unrounded H3 purity sensitivity closeout. Preserves all frozen V2.3/V2.4 structural scores (92,506 candidate alignments + 1,172 standalone TM-align pairs), 459 Louvain operational communities, GEO/RBH profiles, and untouched archive_v2_3/ and archive_v2_4/ snapshots.",
+  "preserved_unchanged_inputs": [
+    "code/third_party/TMalign.cpp (SHA-256 c68bb4ddc4f6162b2aa53fafb53ed8007eb3f24c21e62ced18a93604742fb013)",
+    "results/V23_mature_ca_coords_2520.txt.gz & V23_edge_ledger_tm{1,2}_with_cigar.csv.gz (92,506 rows)",
+    "results/V23_superfamilies_atlas.csv (459 Louvain operational structural communities)",
+    "results/V23_rnaseq_per_gene_stage_profiles.csv.gz & V21_rbh_mapping_ledger.csv.gz (3,655 genes)",
+    "results/V24_specificity_benchmark_pairs.csv.gz (3,293 pos + 3,293 1:1 matched neg) & V24_exhaustive_tmalign_continuous_panel.csv (1,172 pairs)"
+  ],
+  "closeout_items": {
+    "V241_1_zero_event_fpr_ci": "Never report degenerate [0, 0] empirical cluster bootstrap bounds as valid 95% FPR CIs when n_fp == 0; record n_fp, n_negative, n_unique_neg_proteins, max_protein_reuse_in_neg, ci_method, and ci_status='NA_zero_event_bootstrap_degenerate' with NaN CI bounds, without substituting independent-Bernoulli binomial CIs.",
+    "V241_2_endpoint_genus_stratification_naming": "Replace 'family/genus holdout' and '18-genus LOGO holdout' with 'family-balanced and endpoint-genus-stratified cross-genus evaluation'; explicitly record that each cross-genus pair contributes to both endpoint-genus summaries (6,586 = 2 * 3,293 total contributions) and is not an independent external validation fold.",
+    "V241_3_specificity_scope_and_sametop_challenge": "Clarify primary negatives are annotation-disjoint pairs of different CATH topologies (n=202,879 full; n=123,445 cross-class) rather than within-topology analogy controls; separately report all 7,400 same-topology / different-HSF pairs from the same 700-protein pool as an ontology-discordance challenge (neither definitively nonhomologous nor pooled into primary FPR).",
+    "V241_4_operational_community_purity": "Define Louvain struct_sf_tm1 groups as operational structural communities (distinct from single-function or single-HSF evolutionary superfamilies); export per-community annotation count, unique HSF/topology counts, dominant-label fraction (NaN when <2 annotated; never 1.0 for unannotated), and label Fig 3/Table 5 enzyme names as representative/dominant annotations.",
+    "V241_5_posthoc_h3_purity_sensitivity": "Perform post-hoc exploratory H3 sensitivity on unrounded gene-level V23_rnaseq_per_gene_stage_profiles.csv.gz (seed=20261203, B=10,000 bootstrap CIs & one-sided positive-concordance within-dataset stratified permutations) across main core47, mixed-topology-excluded (n=32), topology-pure (>=2 annotated, n=23), and HSF-pure (>=2 annotated, n=22), explicitly marked post-hoc exploratory.",
+    "V241_6_precision_terminology_and_numbers": "Correct 'single-domain' to 'one unique annotated CATH HSF/topology/SCOPe SSF' (noting repeated copies of one Gene3D ID such as multi-LysM proteins are not excluded); replace 'pre-registered' with 'prespecified and versioned analysis plan'; distinguish 60.3% family-balanced pairwise sensitivity from 75/89 HSFs with >=1 detected pair; clarify inclusive 11,875 cohort; separate All (60.3%, 4/3,293) vs Remote (52.2%, 4/2,852); fix SCOPe ordering and imprecise paired-difference phrasing.",
+    "V241_7_synchronized_denominators_and_scope": "Synchronize exact full negative counts (202,879 diff-top; 123,445 diff-class), exact permutation counts (H2=5,000; H3 correlations=10,000; IUT/cohesion=5,000), 586 + 586 = 1,172 panel wording, and exact replay --full-stats coverage across manuscript, tables, figures, README, and reports.",
+    "V241_8_separate_v241_packaging_and_semantic_tests": "Preserve archive_v2_3/, EXTERNAL_AI_REVIEW_PACK_v2.3.zip, archive_v2_4/, and EXTERNAL_AI_REVIEW_PACK_v2.4.zip untouched; add 7 new V2.4.1 semantic regression checks (19 total tests) and verify EXTERNAL_AI_REVIEW_PACK_v2.4.1.zip via clean-unzip end-to-end replay, tests, 8 gates, and 22 mutations."
+  }
+}

@@ -1,0 +1,8 @@
+kingdom_group,best_pdb_archetype,n_hits,n_min50,n_seq_orphans,max_tm
+Fungi_Unseen_Genera,Cerato-platanin,17,13,0,0.987624
+Fungi_Unseen_Genera,LARS,1,1,1,0.579185
+Fungi_Unseen_Genera,NLP,6,5,1,0.958649
+Fungi_Unseen_Genera,SnTox3,3,1,3,0.827082
+Oomycota_Outgroup,Cerato-platanin,1,0,0,0.691046
+Oomycota_Outgroup,LysM,1,1,0,0.616969
+Oomycota_Outgroup,NLP,1,1,0,0.85598
